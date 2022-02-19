@@ -2,11 +2,11 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>https://iforester.me/diary/</loc>
-<lastmod>2020-10-15T00:57:53+08:00</lastmod>
+<lastmod>2022-02-19T23:12:03+08:00</lastmod>
 </url>
 <url>
 <loc>https://iforester.me/note/</loc>
-<lastmod>2020-10-15T00:58:08+08:00</lastmod>
+<lastmod>2022-02-19T23:14:35+08:00</lastmod>
 </url>
 <url>
 <loc>https://iforester.me/blog/diary/2020-10-04-farewell-tsingtao/</loc>
@@ -45,8 +45,12 @@
 <lastmod>2022-02-19T22:36:43+08:00</lastmod>
 </url>
 <url>
-<loc>https://iforester.me/about/</loc>
+<loc>https://iforester.me/about.backup/</loc>
 <lastmod>2020-10-17T18:15:59+08:00</lastmod>
+</url>
+<url>
+<loc>https://iforester.me/about/</loc>
+<lastmod>2022-02-19T23:34:53+08:00</lastmod>
 </url>
 <url>
 <loc>https://iforester.me/archive/</loc>
