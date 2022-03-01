@@ -2,11 +2,11 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>http://localhost:4000/diary/</loc>
-<lastmod>2022-02-20T17:03:08+08:00</lastmod>
+<lastmod>2022-03-01T20:46:55+08:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/note/</loc>
-<lastmod>2022-02-20T16:40:21+08:00</lastmod>
+<lastmod>2022-03-01T20:47:54+08:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/blog/diary/2020-10-04-farewell-tsingtao/</loc>
@@ -42,15 +42,11 @@
 </url>
 <url>
 <loc>http://localhost:4000/blog/diary/2022-02-19-Plague/</loc>
-<lastmod>2022-02-19T22:36:43+08:00</lastmod>
-</url>
-<url>
-<loc>http://localhost:4000/about.backup/</loc>
-<lastmod>2020-10-17T18:15:59+08:00</lastmod>
+<lastmod>2022-02-20T00:03:26+08:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/about/</loc>
-<lastmod>2022-02-19T23:43:51+08:00</lastmod>
+<lastmod>2022-03-01T20:50:38+08:00</lastmod>
 </url>
 <url>
 <loc>http://localhost:4000/archive/</loc>
