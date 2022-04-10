@@ -47,7 +47,7 @@ Powered by Hydejack v9.1.6 <https://hydejack.com/>
 <meta property="twitter:image" content="http://localhost:4000/assets/img/blog/reset%20macos.jpg" />
 <meta property="twitter:title" content="Mac 重置 SMC、NVRAM、PRAM 方法" />
 <script type="application/ld+json">
-{"author":{"@type":"Person","name":"Jerry Chung"},"description":"Repaste from iplaysoft.com. Copyright belongs to the author.","@type":"BlogPosting","image":"http://localhost:4000/assets/img/blog/reset%20macos.jpg","headline":"Mac 重置 SMC、NVRAM、PRAM 方法","dateModified":"2021-02-04T00:00:00+08:00","datePublished":"2021-02-04T00:00:00+08:00","url":"http://localhost:4000/note/2021-02-04-Reset-MacOS/","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/logo.png"},"name":"Jerry Chung"},"mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/note/2021-02-04-Reset-MacOS/"},"@context":"https://schema.org"}</script>
+{"author":{"@type":"Person","name":"Jerry Chung"},"description":"Repaste from iplaysoft.com. Copyright belongs to the author.","@type":"BlogPosting","image":"http://localhost:4000/assets/img/blog/reset%20macos.jpg","headline":"Mac 重置 SMC、NVRAM、PRAM 方法","dateModified":"2022-03-28T17:54:08+08:00","datePublished":"2021-02-04T00:00:00+08:00","url":"http://localhost:4000/note/2021-02-04-Reset-MacOS/","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/logo.png"},"name":"Jerry Chung"},"mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/note/2021-02-04-Reset-MacOS/"},"@context":"https://schema.org"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -112,7 +112,7 @@ Powered by Hydejack v9.1.6 <https://hydejack.com/>
   w._search = {
     DATA_URL: '/assets/sitedata.json?no-cache',
     STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2022-03-25T09:48:33+08:00',
+    INDEX_KEY: 'index--2022-04-04T22:58:04+08:00',
   };
   w._clapButton = true;
 }(window);</script>
@@ -324,6 +324,7 @@ Left here for reference, feel free to delete.
 <p>很多疑难杂症在经过<strong>重置 SMC、NVRAM、PRAM</strong> 之后都神奇地解决了。所以如果你的 Mac 也遇到了一些奇奇怪怪的问题，不妨自行尝试重置一下，有时真的会有奇效。注意：<strong>本文仅适合搭载 Intel 处理器的 Mac 电脑</strong>，配备 M1 芯片的 Mac 并不适用。</p>
 
 <h2 id="mac-重置-smc-方法教程">Mac 重置 SMC 方法教程</h2>
+
 <p><strong>SMC</strong> 系统管理控制器，重置系统管理控制器 (SMC) 可以解决某些与电源、电池和其他功能相关的问题。包括比如电源按钮、USB 端口的电源；电池和充电；风扇和其他热能管理功能；指示灯或感应器，例如状态指示灯（睡眠状态、电池充电状态等）、突发移动感应器、环境光传感器和键盘背光；打开和合上笔记本电脑盖时的行为等等……</p>
 
 <blockquote>
@@ -331,10 +332,12 @@ Left here for reference, feel free to delete.
 点击左上角菜单的 <code class="language-plaintext highlighter-rouge"></code> →“关于本机”→“系统报告”→“控制器”中就能看到你的 Mac 是否配备 Apple T2 芯片了。</p>
 </blockquote>
 
-<h3 id="配备-t2-芯片的-mac-重置-smc-方法教程">配备 T2 芯片的 Mac 重置 SMC 方法教程：</h3>
-<h4 id="配备-t2-芯片的笔记本电脑的重置方法-macbook等">配备 T2 芯片的笔记本电脑的重置方法 (Macbook等)：</h4>
+<h3 id="配备-t2-芯片的-mac-重置-smc-方法教程">配备 T2 芯片的 Mac 重置 SMC 方法教程</h3>
+
+<h4 id="配备-t2-芯片的笔记本电脑的重置方法-macbook等">配备 T2 芯片的笔记本电脑的重置方法 (Macbook等)</h4>
 
 <p>重置 SMC 之前，请尝试以下步骤：</p>
+
 <ol>
   <li>将 Mac 关机。</li>
   <li>按住电源按钮 10 秒钟，然后松开这个按钮。</li>
@@ -342,6 +345,7 @@ Left here for reference, feel free to delete.
 </ol>
 
 <p>如果问题仍然存在，请按照以下步骤重置 SMC：</p>
+
 <ol>
   <li>将 Mac 关机。</li>
   <li>在内建键盘上，同时按住左侧的 <code class="language-plaintext highlighter-rouge">Control</code> + <code class="language-plaintext highlighter-rouge">Option</code> (Alt) +<code class="language-plaintext highlighter-rouge">Shift</code>。Mac 可能会开机</li>
@@ -353,16 +357,19 @@ Left here for reference, feel free to delete.
 <p><img src="https://img.iplaysoft.com/wp-content/uploads/2021/p/mac-reset-smc-nvram-pram/kb1.png!0x0.webp" alt="重置 SMC 按键" /></p>
 
 <h4 id="配备-t2-芯片的台式电脑-imac--mac-mini--mac-pro-等">配备 T2 芯片的台式电脑 (iMac / Mac Mini / Mac Pro 等)</h4>
+
 <ol>
   <li>将 Mac 关机，然后拔下电源线。</li>
   <li>等待 15 秒钟，然后重新接回电源线。</li>
   <li>等待 5 秒钟，然后按下电源按钮以将 Mac 开机。</li>
 </ol>
 
-<h3 id="其他-mac-上重置-smc-方法教程-无-t2-芯片">其他 Mac 上重置 SMC 方法教程 (无 T2 芯片)：</h3>
+<h3 id="其他-mac-上重置-smc-方法教程-无-t2-芯片">其他 Mac 上重置 SMC 方法教程 (无 T2 芯片)</h3>
+
 <p>如果您的 Mac 没有配备 Apple T2 安全芯片，请按照以下步骤操作。</p>
 
 <h4 id="装有不可拆卸电池的笔记本电脑-macbook">装有不可拆卸电池的笔记本电脑 (Macbook)</h4>
+
 <p>这类电脑包括 2009 年中至 2017 年推出的 MacBook Pro 机型、2017 年或之前推出的 MacBook Air 机型，以及所有 MacBook 机型，但 MacBook（13 英寸，2009 年中）除外。</p>
 
 <ol>
@@ -377,6 +384,7 @@ Left here for reference, feel free to delete.
 <p><img src="https://img.iplaysoft.com/wp-content/uploads/2021/p/mac-reset-smc-nvram-pram/kb2.png!0x0.webp" alt="重置 SMC 方法" /></p>
 
 <h4 id="装有可拆卸电池的笔记本电脑-早期型号">装有可拆卸电池的笔记本电脑 (早期型号)</h4>
+
 <p>这类电脑包括 2009 年初或之前推出的所有 MacBook Pro 和 MacBook 机型，以及 MacBook（13 英寸，2009 年中）。</p>
 
 <ol>
@@ -388,6 +396,7 @@ Left here for reference, feel free to delete.
 </ol>
 
 <h4 id="台式电脑-imac--mac-pro--mac-mini-等">台式电脑 (iMac / Mac Pro / Mac Mini 等)</h4>
+
 <ol>
   <li>将 Mac 关机，然后拔下电源线。</li>
   <li>等待 15 秒钟，然后重新接回电源线。</li>
@@ -395,11 +404,13 @@ Left here for reference, feel free to delete.
 </ol>
 
 <h2 id="重置-mac-上的-nvram-或-pram-方法教程">重置 Mac 上的 NVRAM 或 PRAM 方法教程</h2>
+
 <p><strong>NVRAM</strong>（非易失性随机访问存储器）是一小部分内存，Mac 使用这些内存来储存某些设置。同样，PRAM（参数 RAM）也储存着类似的信息，且 <strong>NVRAM 和 PRAM 的重置步骤完全相同</strong>。</p>
 
 <p>重置 NVRAM / PRAM 可以解决一些设置问题，包括音量、显示屏分辨率、启动磁盘选择、时区，以及最近的内核崩溃信息；或者<strong>解决 Mac 系统无法启动的问题</strong>。</p>
 
 <h3 id="怎样重置-mac-的-nvram-和-pram">怎样重置 Mac 的 NVRAM 和 PRAM</h3>
+
 <ol>
   <li>将 Mac 关机</li>
   <li>然后开机并立即同时按住以下四个按键：<code class="language-plaintext highlighter-rouge">Option</code> + <code class="language-plaintext highlighter-rouge">Command</code> + <code class="language-plaintext highlighter-rouge">P</code> + <code class="language-plaintext highlighter-rouge">R</code></li>
@@ -545,7 +556,7 @@ Left here for reference, feel free to delete.
     
 
 
-  <aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">                  <li class="h4">  <a href="/diary/2022-03-23-fragments/" class="flip-title"><span>碎片</span></a>  <time class="faded fine" datetime="2022-03-23T00:00:00+08:00">23 Mar 2022</time></li>                        <li class="h4">  <a href="/diary/2022-03-20-until-your-heart-breaks/" class="flip-title"><span>Until your heart breaks</span></a>  <time class="faded fine" datetime="2022-03-20T00:00:00+08:00">20 Mar 2022</time></li>                        <li class="h4">  <a href="/note/2022-03-15-Living-sacrifice/" class="flip-title"><span>颂圣为奴六十年：中国知识分子活祭</span></a>  <time class="faded fine" datetime="2022-03-15T00:00:00+08:00">15 Mar 2022</time></li>            </ul></aside>
+  <aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Related Posts</h2>  <ul class="related-posts">                  <li class="h4">  <a href="/note/2022-04-04-Yi-Lei/" class="flip-title"><span>黑暗时代的人们</span></a>  <time class="faded fine" datetime="2022-04-04T00:00:00+08:00">04 Apr 2022</time></li>                        <li class="h4">  <a href="/note/2022-04-04-Shuimuding/" class="flip-title"><span>捋一下中国的防疫到底在防啥？</span></a>  <time class="faded fine" datetime="2022-04-04T00:00:00+08:00">04 Apr 2022</time></li>                        <li class="h4">  <a href="/note/2022-03-29-Chengpeng-Li/" class="flip-title"><span>有些事要写进历史的，有些人，已不像人</span></a>  <time class="faded fine" datetime="2022-03-29T00:00:00+08:00">29 Mar 2022</time></li>            </ul></aside>
 
   
 
