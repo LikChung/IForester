@@ -1,5 +1,25 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-us"><generator uri="https://jekyllrb.com/" version="4.2.2">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en-us" /><updated>2022-04-04T22:58:04+08:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">IForester</title><subtitle>A blog of Jerry Chung.
-</subtitle><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><entry><title type="html">捋一下中国的防疫到底在防啥？</title><link href="http://localhost:4000/note/2022-04-04-Shuimuding/" rel="alternate" type="text/html" title="捋一下中国的防疫到底在防啥？" /><published>2022-04-04T00:00:00+08:00</published><updated>2022-04-04T14:17:37+08:00</updated><id>http://localhost:4000/note/Shuimuding</id><content type="html" xml:base="http://localhost:4000/note/2022-04-04-Shuimuding/"><![CDATA[<p>这波疫情造成的舆论撕裂大家已经看到了，我这两天一直在看各方说法，一直没写点什么，是因为看得我自己也是比较迷糊。</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-us"><generator uri="https://jekyllrb.com/" version="4.2.2">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en-us" /><updated>2022-04-21T23:14:47+08:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">IForester</title><subtitle>A blog of Jerry Chung.
+</subtitle><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><entry><title type="html">I just don’t belong here</title><link href="http://localhost:4000/diary/2022-04-21-I-just-don't-belong-here/" rel="alternate" type="text/html" title="I just don’t belong here" /><published>2022-04-21T00:00:00+08:00</published><updated>2022-04-21T23:13:16+08:00</updated><id>http://localhost:4000/diary/I%20just%20don't%20belong%20here</id><content type="html" xml:base="http://localhost:4000/diary/2022-04-21-I-just-don't-belong-here/"><![CDATA[<p>并不在意去逛哪座庙宇，在意的是身旁会不会有你</p>
+
+<p>也不在意卜卦是凶是吉，因为心早就偷偷镌刻唯一</p>
+
+<p>不过又一次笨拙的试探，却连打字双手都战战兢兢</p>
+
+<p>你答复总是委婉而得体，轻描淡写透出边界与客气</p>
+
+<p>单恋是和盘托出自己，梦想另一双手承接落空自欺</p>
+
+<p>琉璃沿指尖滑落坠地，手心依旧温润破碎声音动听</p>
+
+<p>爱这哭不出的暮春午后，满庭阳光让情绪无处藏匿</p>
+
+<p>藏不住幻想有你的未来，藏不住这恋恋不舍的心意</p>
+
+<p>藏不住回忆里你的一切，只能藏起分崩离析的自己</p>
+
+<p>「I just don’t belong here」</p>
+
+<p>也许，我亦不属于这里</p>]]></content><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><category term="diary" /><summary type="html"><![CDATA[“I hear the wind blow. Through the tree so soft and so slow. Telling me I've got to go"]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/blog/ferry.jpg" /><media:content medium="image" url="http://localhost:4000/assets/img/blog/ferry.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">捋一下中国的防疫到底在防啥？</title><link href="http://localhost:4000/note/2022-04-04-Shuimuding/" rel="alternate" type="text/html" title="捋一下中国的防疫到底在防啥？" /><published>2022-04-04T00:00:00+08:00</published><updated>2022-04-04T14:17:37+08:00</updated><id>http://localhost:4000/note/Shuimuding</id><content type="html" xml:base="http://localhost:4000/note/2022-04-04-Shuimuding/"><![CDATA[<p>这波疫情造成的舆论撕裂大家已经看到了，我这两天一直在看各方说法，一直没写点什么，是因为看得我自己也是比较迷糊。</p>
 
 <p>直到今天看到的两个消息，我才把中间我一直比较迷糊的几个扣儿给解开了，这一系列的因果关系我个人觉得算是捋清楚了。记录一下，也是给大家做个参考。</p>
 
@@ -473,28 +493,4 @@
 <ul>
   <li>如果您使用的是 Mac 台式电脑而非笔记本电脑，并且每次关闭 Mac 并断开 Mac 电源时，音量或时区等设置均会重置，则您可能需要更换 Mac 中的电池。这个小电池位于电脑的主板上，用于在断开 Mac 电源连接时帮助 NVRAM 保存设置。您可以携 Mac 前往 Apple 服务提供商处来更换该电池。</li>
   <li>如果遇到了与睡眠、唤醒、电源、为 Mac 笔记本电脑电池充电有关的问题或其他与电源相关的症状，您可能需要根据本文前面的方法重置 SMC（系统管理控制器）。</li>
-</ul>]]></content><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><category term="note" /><summary type="html"><![CDATA[Repaste from iplaysoft.com. Copyright belongs to the author.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/blog/reset%20macos.jpg" /><media:content medium="image" url="http://localhost:4000/assets/img/blog/reset%20macos.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">琐记</title><link href="http://localhost:4000/diary/2021-01-24-trivia/" rel="alternate" type="text/html" title="琐记" /><published>2021-01-24T00:00:00+08:00</published><updated>2022-03-28T17:54:00+08:00</updated><id>http://localhost:4000/diary/trivia</id><content type="html" xml:base="http://localhost:4000/diary/2021-01-24-trivia/"><![CDATA[<p>好久没有更新日志，都忘了上次写东西是什么时候。应该过了蛮久了吧，你们好吗？</p>
-
-<p>我过得不算好，但还不至于崩溃。总想着说些什么，也总想着写出完美的动听的语言。然而，一旦沾染上「完美主义」倾向，对我而言就是无止尽的拖延。</p>
-
-<p>因为害怕不完美，不如不要开始 —— 这是大部分悲剧的根源。</p>
-
-<p>和小花酱 24 个月的恋爱终于还是结束了，句点却难得的完美，落在一月一个阳光明媚的傍晚。她让我明白癫狂的人生可以是多么可笑与可悲。这样的道理，她何时才会明白，也许永远不会。</p>
-
-<p>雨汀和鸥朋订婚了。我不知道该说什么。兜兜转转他们还是在一起了，我是这场游戏的陪练吧。游戏结束了，我也可以卸下了。</p>
-
-<p>同龄人结婚、生孩，按部就班进行着世俗期望的人生。</p>
-
-<p>而我困在自己的世界太久，当我醒来朝窗外望去，外面早已变得物是人非。</p>
-
-<p>菁说，她后悔了。</p>
-
-<p>眼下的我不会答应她。我还无法明了自己的真心，也不愿意用她来填补内心那无边的空洞，就像重演当初小花来时的悲剧。</p>
-
-<p>至于工作，上司对我的期待也许太高了，我也无法原谅我自己。</p>
-
-<p>还有那大概率源于压力的关节疼痛，越来越频繁，以至于当初带来的药物即将见底，不得已补充了新的消炎药。</p>
-
-<p>Hey, won’t you kill me? my black puppy.</p>
-
-<p>I will keep my eyes on you and live with you, forever probably.</p>]]></content><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><category term="diary" /><summary type="html"><![CDATA[我没有离开，只是暂时无言。日子还在进行，一切都不是终点，只要活着，就会有很多麻烦也会有幸福。不是吗。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/blog/trivia.jpg" /><media:content medium="image" url="http://localhost:4000/assets/img/blog/trivia.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+</ul>]]></content><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><category term="note" /><summary type="html"><![CDATA[Repaste from iplaysoft.com. Copyright belongs to the author.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/blog/reset%20macos.jpg" /><media:content medium="image" url="http://localhost:4000/assets/img/blog/reset%20macos.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
