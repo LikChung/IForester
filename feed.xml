@@ -1,5 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-us"><generator uri="https://jekyllrb.com/" version="4.2.2">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en-us" /><updated>2022-04-25T20:00:36+08:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">IForester</title><subtitle>A blog of Jerry Chung.
-</subtitle><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><entry><title type="html">I just don’t belong here</title><link href="http://localhost:4000/diary/2022-04-21-I-just-don't-belong-here/" rel="alternate" type="text/html" title="I just don’t belong here" /><published>2022-04-21T00:00:00+08:00</published><updated>2022-04-25T19:59:44+08:00</updated><id>http://localhost:4000/diary/I%20just%20don't%20belong%20here</id><content type="html" xml:base="http://localhost:4000/diary/2022-04-21-I-just-don't-belong-here/"><![CDATA[<p>并不在意去逛哪座庙宇，在意的是身旁会不会有你</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-us"><generator uri="https://jekyllrb.com/" version="4.2.2">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en-us" /><updated>2022-05-07T22:52:55+08:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">IForester</title><subtitle>A blog of Jerry Chung.
+</subtitle><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><entry><title type="html">失败的玩具</title><link href="http://localhost:4000/diary/2022-05-07-Self-deception/" rel="alternate" type="text/html" title="失败的玩具" /><published>2022-05-07T00:00:00+08:00</published><updated>2022-05-07T22:48:10+08:00</updated><id>http://localhost:4000/diary/Self-deception</id><content type="html" xml:base="http://localhost:4000/diary/2022-05-07-Self-deception/"><![CDATA[<p>下午三点半，仪器信号突然异常，白费两个小时做无用功，才发现主要问题是信号采集软件出bug，只需重启就能解决。于是绷了好久的情绪开始松动，尽管维持着表面的平静，内心逐渐从开始的烦躁到沮丧，再到苦闷无力。实验本来就会伴随各种意外状况，这么些年的经验何尝不知？只是在特别疲劳的状态下，还是难以掩饰处理意外时的力不从心，不由自主要对自己感到失望了。是，我想要更丰富的经验更敏捷的大脑更利落的操作，哪怕再怎么劳累，起码能保证不出错，而不是现在这个很逊的我。</p>
+
+<p>并不是喜欢苛刻自己，只是习惯了和自己对抗，以几十年的光阴建立的模式。若非如此，便无法解释一些事情的不尽人意。我是百分之百迷信前因后果的人，运气、外部条件仅供参考，不在我的正式战报内；或者说，我是百分之百在意「确定感」和「掌控感」的人，不可捉摸的意外不应成为决定性的桎梏。唯有人——唯有「我」——是本可以确确实实掌握的，我是我自己的玩具。</p>
+
+<p>我再也不要经历一次从前的事情。将近一个月来用超负荷工作麻痹大脑，就是为了不去唤醒拼命想忘掉的记忆，以及逃避让人窒息的分离焦虑。我记得那没有说出口的第三个梦：是一件披在某人肩上的黑色外套，和另一个陌生的侧影。我的内心似乎抱定结局会是不可收拾的悲剧，或早或晚。如果我的身体支撑不住疲劳先行罢工，倒也体面。老庄、修行、正念在巨大的不确定疑云前，仿佛全是儿戏，脆弱和偏执无处遁形。</p>
+
+<p>窗外好像又下起雨，教堂前那棵树的花都要零落成泥了吧？在我心里，这场雨不会停。</p>]]></content><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><category term="diary" /><summary type="html"><![CDATA[Chromatogram view显示异常的非连续性noise，一个个noise peaks，波谷伴随着ion mobility的信号中断。Column pressure比初始高出一截。要么column堵了，要么ion source污染了。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/blog/broken%20bear.jpg" /><media:content medium="image" url="http://localhost:4000/assets/img/blog/broken%20bear.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">I just don’t belong here</title><link href="http://localhost:4000/diary/2022-04-21-I-just-don't-belong-here/" rel="alternate" type="text/html" title="I just don’t belong here" /><published>2022-04-21T00:00:00+08:00</published><updated>2022-04-25T19:59:44+08:00</updated><id>http://localhost:4000/diary/I%20just%20don't%20belong%20here</id><content type="html" xml:base="http://localhost:4000/diary/2022-04-21-I-just-don't-belong-here/"><![CDATA[<p>并不在意去逛哪座庙宇，在意的是身旁会不会有你</p>
 
 <p>也不在意卜卦是凶是吉，因为心早就偷偷镌刻唯一</p>
 
@@ -381,116 +387,4 @@
 
 <p>那么今年就让我为自己定个小目标吧，愿自己更细致感知每一天，从而认真过好每一天——不论它带给我的感受是好是坏。</p>
 
-<p>新年快乐。</p>]]></content><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><category term="diary" /><summary type="html"><![CDATA[变化其实无时无刻不在发生，只是太过于稀松平常，或者太过于麻木不仁，以至于忽视了每天身心的变化，直到累积到春节，这个约定俗成的节点，才恍然发现。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/blog/2021%20spring%20festival.jpg" /><media:content medium="image" url="http://localhost:4000/assets/img/blog/2021%20spring%20festival.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Mac 重置 SMC、NVRAM、PRAM 方法</title><link href="http://localhost:4000/note/2021-02-04-Reset-MacOS/" rel="alternate" type="text/html" title="Mac 重置 SMC、NVRAM、PRAM 方法" /><published>2021-02-04T00:00:00+08:00</published><updated>2022-03-28T17:54:08+08:00</updated><id>http://localhost:4000/note/Reset%20MacOS</id><content type="html" xml:base="http://localhost:4000/note/2021-02-04-Reset-MacOS/"><![CDATA[<p>使用苹果 Mac 或 MacBook 电脑的过程中，经常会遇到各种各样的问题和疑难杂症，比如系统卡顿、无法启动等。如果联系苹果客服技术支持，很多时候他们都会引导你首先尝试<strong>重置 SMC</strong>、<strong>重置 NVRAM 和 PRAM</strong> 等措施。</p>
-
-<p>很多疑难杂症在经过<strong>重置 SMC、NVRAM、PRAM</strong> 之后都神奇地解决了。所以如果你的 Mac 也遇到了一些奇奇怪怪的问题，不妨自行尝试重置一下，有时真的会有奇效。注意：<strong>本文仅适合搭载 Intel 处理器的 Mac 电脑</strong>，配备 M1 芯片的 Mac 并不适用。</p>
-
-<h2 id="mac-重置-smc-方法教程">Mac 重置 SMC 方法教程</h2>
-
-<p><strong>SMC</strong> 系统管理控制器，重置系统管理控制器 (SMC) 可以解决某些与电源、电池和其他功能相关的问题。包括比如电源按钮、USB 端口的电源；电池和充电；风扇和其他热能管理功能；指示灯或感应器，例如状态指示灯（睡眠状态、电池充电状态等）、突发移动感应器、环境光传感器和键盘背光；打开和合上笔记本电脑盖时的行为等等……</p>
-
-<blockquote>
-  <p>检查你的 Mac 是否配备 T2 芯片：
-点击左上角菜单的 <code class="language-plaintext highlighter-rouge"></code> →“关于本机”→“系统报告”→“控制器”中就能看到你的 Mac 是否配备 Apple T2 芯片了。</p>
-</blockquote>
-
-<h3 id="配备-t2-芯片的-mac-重置-smc-方法教程">配备 T2 芯片的 Mac 重置 SMC 方法教程</h3>
-
-<h4 id="配备-t2-芯片的笔记本电脑的重置方法-macbook等">配备 T2 芯片的笔记本电脑的重置方法 (Macbook等)</h4>
-
-<p>重置 SMC 之前，请尝试以下步骤：</p>
-
-<ol>
-  <li>将 Mac 关机。</li>
-  <li>按住电源按钮 10 秒钟，然后松开这个按钮。</li>
-  <li>等待几秒钟，然后按下电源按钮以将 Mac 开机。</li>
-</ol>
-
-<p>如果问题仍然存在，请按照以下步骤重置 SMC：</p>
-
-<ol>
-  <li>将 Mac 关机。</li>
-  <li>在内建键盘上，同时按住左侧的 <code class="language-plaintext highlighter-rouge">Control</code> + <code class="language-plaintext highlighter-rouge">Option</code> (Alt) +<code class="language-plaintext highlighter-rouge">Shift</code>。Mac 可能会开机</li>
-  <li>按住全部三个按键 7 秒钟，然后在不松开按键的情况下按住电源按钮。如果 Mac 处于开机状态，它将在您按住这些按键时关机。</li>
-  <li>继续按住全部四个按键 7 秒钟，然后松开这些按键。</li>
-  <li>等待几秒钟，然后按下电源按钮以将 Mac 开机。</li>
-</ol>
-
-<p><img src="https://img.iplaysoft.com/wp-content/uploads/2021/p/mac-reset-smc-nvram-pram/kb1.png!0x0.webp" alt="重置 SMC 按键" /></p>
-
-<h4 id="配备-t2-芯片的台式电脑-imac--mac-mini--mac-pro-等">配备 T2 芯片的台式电脑 (iMac / Mac Mini / Mac Pro 等)</h4>
-
-<ol>
-  <li>将 Mac 关机，然后拔下电源线。</li>
-  <li>等待 15 秒钟，然后重新接回电源线。</li>
-  <li>等待 5 秒钟，然后按下电源按钮以将 Mac 开机。</li>
-</ol>
-
-<h3 id="其他-mac-上重置-smc-方法教程-无-t2-芯片">其他 Mac 上重置 SMC 方法教程 (无 T2 芯片)</h3>
-
-<p>如果您的 Mac 没有配备 Apple T2 安全芯片，请按照以下步骤操作。</p>
-
-<h4 id="装有不可拆卸电池的笔记本电脑-macbook">装有不可拆卸电池的笔记本电脑 (Macbook)</h4>
-
-<p>这类电脑包括 2009 年中至 2017 年推出的 MacBook Pro 机型、2017 年或之前推出的 MacBook Air 机型，以及所有 MacBook 机型，但 MacBook（13 英寸，2009 年中）除外。</p>
-
-<ol>
-  <li>将 Mac 关机。</li>
-  <li>在内建键盘上，同时按住键盘左侧的 <code class="language-plaintext highlighter-rouge">Shift</code> + <code class="language-plaintext highlighter-rouge">Control</code> + <code class="language-plaintext highlighter-rouge">Option</code> (Alt)</li>
-  <li>在按住全部三个按键的情况下，按住电源按钮。</li>
-  <li>全部 4 个按键已被按下的笔记本电脑键盘</li>
-  <li>按住全部四个按键 10 秒钟。</li>
-  <li>松开所有按键，然后按下电源按钮以将 Mac 开机。</li>
-</ol>
-
-<p><img src="https://img.iplaysoft.com/wp-content/uploads/2021/p/mac-reset-smc-nvram-pram/kb2.png!0x0.webp" alt="重置 SMC 方法" /></p>
-
-<h4 id="装有可拆卸电池的笔记本电脑-早期型号">装有可拆卸电池的笔记本电脑 (早期型号)</h4>
-
-<p>这类电脑包括 2009 年初或之前推出的所有 MacBook Pro 和 MacBook 机型，以及 MacBook（13 英寸，2009 年中）。</p>
-
-<ol>
-  <li>将 Mac 关机。</li>
-  <li>拆下电池。</li>
-  <li>按住电源按钮 5 秒钟。</li>
-  <li>重新安装电池。</li>
-  <li>按下电源按钮以将 Mac 开机。</li>
-</ol>
-
-<h4 id="台式电脑-imac--mac-pro--mac-mini-等">台式电脑 (iMac / Mac Pro / Mac Mini 等)</h4>
-
-<ol>
-  <li>将 Mac 关机，然后拔下电源线。</li>
-  <li>等待 15 秒钟，然后重新接回电源线。</li>
-  <li>等待 5 秒钟，然后按下电源按钮以将 Mac 开机。</li>
-</ol>
-
-<h2 id="重置-mac-上的-nvram-或-pram-方法教程">重置 Mac 上的 NVRAM 或 PRAM 方法教程</h2>
-
-<p><strong>NVRAM</strong>（非易失性随机访问存储器）是一小部分内存，Mac 使用这些内存来储存某些设置。同样，PRAM（参数 RAM）也储存着类似的信息，且 <strong>NVRAM 和 PRAM 的重置步骤完全相同</strong>。</p>
-
-<p>重置 NVRAM / PRAM 可以解决一些设置问题，包括音量、显示屏分辨率、启动磁盘选择、时区，以及最近的内核崩溃信息；或者<strong>解决 Mac 系统无法启动的问题</strong>。</p>
-
-<h3 id="怎样重置-mac-的-nvram-和-pram">怎样重置 Mac 的 NVRAM 和 PRAM</h3>
-
-<ol>
-  <li>将 Mac 关机</li>
-  <li>然后开机并立即同时按住以下四个按键：<code class="language-plaintext highlighter-rouge">Option</code> + <code class="language-plaintext highlighter-rouge">Command</code> + <code class="language-plaintext highlighter-rouge">P</code> + <code class="language-plaintext highlighter-rouge">R</code></li>
-  <li>您可以在大约 20 秒后松开这些按键，在此期间您的 Mac 可能看似在重新启动。</li>
-</ol>
-
-<ul>
-  <li>如果 Mac 电脑发出启动声，您可以在第二次启动声过后松开这些按键。</li>
-  <li>在搭载 Apple T2 安全芯片的 Mac 电脑上，您可以在 Apple 标志第二次出现并消失后松开这些按键。</li>
-</ul>
-
-<blockquote>
-  <p>注意：如果您的 Mac 使用了<a href="https://support.apple.com/zh-cn/HT204455">固件密码</a>，这个组合键将不起任何作用或导致您的 Mac 从 macOS 恢复功能启动。要重置 NVRAM，请先关闭固件密码。</p>
-</blockquote>
-
-<p>如果你重置了 NVRAM 和 PRAM，在您的 Mac 启动后，您可能需要打开“系统偏好设置”并调整已重置的任何设置，例如音量、显示屏分辨率、启动磁盘选择或时区。</p>
-
-<ul>
-  <li>如果您使用的是 Mac 台式电脑而非笔记本电脑，并且每次关闭 Mac 并断开 Mac 电源时，音量或时区等设置均会重置，则您可能需要更换 Mac 中的电池。这个小电池位于电脑的主板上，用于在断开 Mac 电源连接时帮助 NVRAM 保存设置。您可以携 Mac 前往 Apple 服务提供商处来更换该电池。</li>
-  <li>如果遇到了与睡眠、唤醒、电源、为 Mac 笔记本电脑电池充电有关的问题或其他与电源相关的症状，您可能需要根据本文前面的方法重置 SMC（系统管理控制器）。</li>
-</ul>]]></content><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><category term="note" /><summary type="html"><![CDATA[Repaste from iplaysoft.com. Copyright belongs to the author.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/blog/reset%20macos.jpg" /><media:content medium="image" url="http://localhost:4000/assets/img/blog/reset%20macos.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<p>新年快乐。</p>]]></content><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><category term="diary" /><summary type="html"><![CDATA[变化其实无时无刻不在发生，只是太过于稀松平常，或者太过于麻木不仁，以至于忽视了每天身心的变化，直到累积到春节，这个约定俗成的节点，才恍然发现。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/blog/2021%20spring%20festival.jpg" /><media:content medium="image" url="http://localhost:4000/assets/img/blog/2021%20spring%20festival.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
