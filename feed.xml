@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-us"><generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en-us" /><updated>2023-08-04T19:46:10+08:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">IForester</title><subtitle>A blog of Jerry Chung.
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-us"><generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" hreflang="en-us" /><updated>2023-08-04T20:37:08+08:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">IForester</title><subtitle>A blog of Jerry Chung.
 </subtitle><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><entry><title type="html">博客迁移到 Arch Linux</title><link href="http://localhost:4000/diary/2023-08-02-Migration-to-arch-linux/" rel="alternate" type="text/html" title="博客迁移到 Arch Linux" /><published>2023-08-02T00:00:00+08:00</published><updated>2023-08-02T18:20:19+08:00</updated><id>http://localhost:4000/diary/Migration%20to%20arch%20linux</id><content type="html" xml:base="http://localhost:4000/diary/2023-08-02-Migration-to-arch-linux/"><![CDATA[<p>Iforester 是一个静态的博客，它最初的搭建和之后的每一次编译都是在一台运行 Manjaro 的 vm 虚拟机上完成的。为什么不在 host 上建站而非要费力在 vm 上实现呢？因为我只想在 host 配置整洁的开发环境来完成工作需求，而不太愿意安装 jekyll 依赖的那堆东西。如此，vm 作为一个代班，唯一的任务就是编译 jekyll，然后将编译好的静态文件部署到服务器上，不用担心万恶的依赖和胡搅蛮缠的环境配置，我觉得蛮 k.i.s.s. 的。</p>
 
 <p>没错，既然需要解决依赖，找个包管理方便的发行版可以省很多力气，Arch 系就是最好的选择。Manjaro 是 Arch 的衍生版，却比 Arch 安装和配置容易得多，几乎属于开箱即用型，从博客创建至今的三年一直都很可靠。但是从年少起就喜欢原版 Arch，也曾经在 Arch + i3wm 的环境下使用过一整年，虽然也有滚挂过的体验，好在当时有大把的时间和精力来排错，也算是一段美好的回忆。所以，当我决定将博客迁移到 Arch 上时，我并没有太多的顾虑。</p>
@@ -67,7 +67,7 @@
 
 <p>冬去春来。春天美妙无比。春天一到，我也好她也好猫也好无不如释重负。四月间铁路有几天罢工。一有罢工，我们真是欢欣鼓舞。一整天一列车都没有。我和她抱着猫到路轨上晒太阳。安静得简直像坐在湖底。我们年轻，新婚不久，阳光免费。</p>
 
-<p>至今每次听到 「贫穷」 二字，我都会想起那块的细长土地。那房子现在到底住着什么人呢？</p>]]></content><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><category term="note" /><summary type="html"><![CDATA[冬去春来。春天美妙无比。春天一到，我也好她也好猫也好无不如释重负。四月间铁路有几天罢工。一有罢工，我们真是欢欣鼓舞。一整天一列车都没有。我和她抱着猫到路轨上晒太阳。安静得简直像坐在湖底。我们年轻，新婚不久，阳光免费。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/blog/Railway%20house.jpg" /><media:content medium="image" url="http://localhost:4000/assets/img/blog/Railway%20house.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">挪威的森林 第十章节选</title><link href="http://localhost:4000/note/2023-03-02-Norwegian-wood/" rel="alternate" type="text/html" title="挪威的森林 第十章节选" /><published>2023-03-02T00:00:00+08:00</published><updated>2023-08-04T18:10:14+08:00</updated><id>http://localhost:4000/note/Norwegian%20wood</id><content type="html" xml:base="http://localhost:4000/note/2023-03-02-Norwegian-wood/"><![CDATA[<p>１９７０年这一陌生年轮来临了，我的２０岁已算彻底告终，而踏入新的沼泽地带。学年末有考试，我比较轻松地一一过关。因为别无他事，几乎天天到校，即使不特别用功，应付考试也轻而易举。</p>
+<p>至今每次听到 「贫穷」 二字，我都会想起那块的细长土地。那房子现在到底住着什么人呢？</p>]]></content><author><name>Jerry Chung</name><email>lik_chung@163.com</email></author><category term="note" /><summary type="html"><![CDATA[冬去春来。春天美妙无比。春天一到，我也好她也好猫也好无不如释重负。四月间铁路有几天罢工。一有罢工，我们真是欢欣鼓舞。一整天一列车都没有。我和她抱着猫到路轨上晒太阳。安静得简直像坐在湖底。我们年轻，新婚不久，阳光免费。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:4000/assets/img/blog/Railway%20house.jpg" /><media:content medium="image" url="http://localhost:4000/assets/img/blog/Railway%20house.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">挪威的森林 第十章节选</title><link href="http://localhost:4000/note/2023-03-02-Norwegian-wood/" rel="alternate" type="text/html" title="挪威的森林 第十章节选" /><published>2023-03-02T00:00:00+08:00</published><updated>2023-08-04T20:35:08+08:00</updated><id>http://localhost:4000/note/Norwegian%20wood</id><content type="html" xml:base="http://localhost:4000/note/2023-03-02-Norwegian-wood/"><![CDATA[<p>１９７０年这一陌生年轮来临了，我的２０岁已算彻底告终，而踏入新的沼泽地带。学年末有考试，我比较轻松地一一过关。因为别无他事，几乎天天到校，即使不特别用功，应付考试也轻而易举。</p>
 
 <p>宿舍院内闹了几场纠纷。自成一派的一伙人把安全帽和铁棍藏在宿舍里，结果同管理主任豢养的体育会派系的学生短兵相接，两人受伤，六人被逐出宿舍。这一事件的余波所及，此后每天总有地方吵吵闹闹，宿舍院内始终笼罩着令人窒息的气氛，每个人的神经都绷得紧紧的。结果城门失火殃及池鱼，我也险些惨遭体育会派系学生的殴打，幸亏永泽居中调解，才免受皮肉之苦。总之，是到了退出宿舍的时候。</p>
 
@@ -99,13 +99,15 @@
 
 <p>搬迁后三天，我给直子写信。我写了新居的情形。告诉她自己终于从乱糟糟的宿舍里挣脱出来，从此再也不必受那些无聊家伙的无聊算盘的干扰。每当想到这点，我就觉得不胜欣喜和坦然，准备在此以新的心情开始新的生活。</p>
 
-<p>窗外是一大片庭园，附近的猫们将其作为集会场所。我一得闲，就歪倒在檐廊中观望那些猫。具体多少只倒不甚清楚，反正数目相当之多，而且都在横躺竖卧地晒太阳。它们似乎不大欢迎我住在这所独房里，但我拿出几块吃剩下的干酪后，有几只便挪步上前，战战兢兢地吃了下去。说不定过几天就会同它们成为好朋友。其中有一只耳朵少了半边的花纹公猫，这家伙同我原来宿舍的管理主任相似得惊人，我真担心庭园里会马上有国旗升起。</p>
+<blockquote>
+  <p>窗外是一大片庭园，附近的猫们将其作为集会场所。我一得闲，就歪倒在檐廊中观望那些猫。具体多少只倒不甚清楚，反正数目相当之多，而且都在横躺竖卧地晒太阳。它们似乎不大欢迎我住在这所独房里，但我拿出几块吃剩下的干酪后，有几只便挪步上前，战战兢兢地吃了下去。说不定过几天就会同它们成为好朋友。其中有一只耳朵少了半边的花纹公猫，这家伙同我原来宿舍的管理主任相似得惊人，我真担心庭园里会马上有国旗升起。</p>
 
-<p>距学校是远了些，但进入专业课程之后，早上的课大为减少，算不得什么大问题。而且可以在电车中悠然看书，因祸得福也未可知。最后就只剩下在吉祥寺附近找一份每周可干三四天而又不甚辛苦的零工了。那一来，我就可以重返每天都要上发条的生活。</p>
+  <p>距学校是远了些，但进入专业课程之后，早上的课大为减少，算不得什么大问题。而且可以在电车中悠然看书，因祸得福也未可知。最后就只剩下在吉祥寺附近找一份每周可干三四天而又不甚辛苦的零工了。那一来，我就可以重返每天都要上发条的生活。</p>
 
-<p>我并不想催你仓促做出决定，但春天毕竟是适合从头做事的季节，因此，如果我们能够从４月开始共同生活，我觉得恐怕再好不过。顺利的话，你还可以去大学复学。假如一起住有问题，也不妨在附近为你另找住处。总之最重要的是我们可以近在咫尺，朝夕相守。当然，也不是非在春季不可。如果你以为夏季合适，夏季也ＯＫ，没有问题。对此你是怎么想的——能来信告诉我么？</p>
+  <p>我并不想催你仓促做出决定，但春天毕竟是适合从头做事的季节，因此，如果我们能够从４月开始共同生活，我觉得恐怕再好不过。顺利的话，你还可以去大学复学。假如一起住有问题，也不妨在附近为你另找住处。总之最重要的是我们可以近在咫尺，朝夕相守。当然，也不是非在春季不可。如果你以为夏季合适，夏季也ＯＫ，没有问题。对此你是怎么想的——能来信告诉我么？</p>
 
-<p>从现在开始，我打算好好找时间打一段工，得把搬迁费用挣出来。一个人生活，各种开销相当不少。锅碗瓢盆也必须一应俱全。但３月份有时间，一定前去看你。请告诉我合适日期好么？届时也想去一趟京都。我是多么希望同你见面啊！等待你的来信。</p>
+  <p>从现在开始，我打算好好找时间打一段工，得把搬迁费用挣出来。一个人生活，各种开销相当不少。锅碗瓢盆也必须一应俱全。但３月份有时间，一定前去看你。请告诉我合适日期好么？届时也想去一趟京都。我是多么希望同你见面啊！等待你的来信。</p>
+</blockquote>
 
 <p>此后两三天时间，我在吉祥寺的街上一件件买了些杂货，开始在家里做简单的饭菜。另外从附近木材店里买好木料，请其锯好，做了一张学习用桌，吃饭也暂且用它。还做了个碗橱，买齐了调味料。一只半岁左右的白毛母猫已和我混熟，开始在我这儿吃饭。我给这猫取个名字，叫「海鸥」。</p>
 
