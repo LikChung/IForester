@@ -47,7 +47,7 @@ Powered by Hydejack v9.1.6 <https://hydejack.com/>
 <meta property="twitter:image" content="http://localhost:4000/assets/img/blog/My%20arch%20linux.jpg" />
 <meta property="twitter:title" content="博客迁移到 Arch Linux" />
 <script type="application/ld+json">
-{"headline":"博客迁移到 Arch Linux","dateModified":"2023-08-02T18:20:19+08:00","datePublished":"2023-08-02T00:00:00+08:00","image":"http://localhost:4000/assets/img/blog/My%20arch%20linux.jpg","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/logo.png"},"name":"Jerry Chung"},"mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/diary/2023-08-02-Migration-to-arch-linux/"},"url":"http://localhost:4000/diary/2023-08-02-Migration-to-arch-linux/","author":{"@type":"Person","name":"Jerry Chung"},"description":"好久没有更新博客，这一次是因为博客迁移到了 Arch Linux 上，信手写个记录。也算是一种自我敦促，敦促自己不要鸽下去了。","@type":"BlogPosting","@context":"https://schema.org"}</script>
+{"headline":"博客迁移到 Arch Linux","dateModified":"2023-08-17T16:25:19+08:00","datePublished":"2023-08-02T00:00:00+08:00","url":"http://localhost:4000/diary/2023-08-02-Migration-to-arch-linux/","author":{"@type":"Person","name":"Jerry Chung"},"description":"好久没有更新博客，这一次是因为博客迁移到了 Arch Linux 上，信手写个记录。也算是一种自我敦促，敦促自己不要鸽下去了。","@type":"BlogPosting","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"http://localhost:4000/assets/img/logo.png"},"name":"Jerry Chung"},"image":"http://localhost:4000/assets/img/blog/My%20arch%20linux.jpg","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/diary/2023-08-02-Migration-to-arch-linux/"},"@context":"https://schema.org"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -112,7 +112,7 @@ Powered by Hydejack v9.1.6 <https://hydejack.com/>
   w._search = {
     DATA_URL: '/assets/sitedata.json?no-cache',
     STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2023-08-04T21:07:14+08:00',
+    INDEX_KEY: 'index--2023-08-17T16:30:23+08:00',
   };
   w._clapButton = true;
 }(window);</script>
@@ -318,11 +318,11 @@ Left here for reference, feel free to delete.
   </header>
 
   
-    <p>Iforester 是一个静态的博客，它最初的搭建和之后的每一次编译都是在一台运行 Manjaro 的 vm 虚拟机上完成的。为什么不在 host 上建站而非要费力在 vm 上实现呢？因为我只想在 host 配置整洁的开发环境来完成工作需求，而不太愿意安装 jekyll 依赖的那堆东西。如此，vm 作为一个代班，唯一的任务就是编译 jekyll，然后将编译好的静态文件部署到服务器上，不用担心万恶的依赖和胡搅蛮缠的环境配置，我觉得蛮 k.i.s.s. 的。</p>
+    <p>IForester 是一个静态的博客，它最初的搭建和之后的每一次编译都是在一台运行 Manjaro 的 vm 虚拟机上完成的。为什么不在 host 上建站而非要费力在 vm 上实现呢？因为我只想在 host 配置整洁的开发环境来完成工作需求，而不太愿意安装 jekyll 依赖的那堆东西。如此，vm 作为一个代班，唯一的任务就是编译 jekyll，然后将编译好的静态文件部署到服务器上，不用担心万恶的依赖和胡搅蛮缠的环境配置，我觉得蛮 k.i.s.s. 的。</p>
 
 <p>没错，既然需要解决依赖，找个包管理方便的发行版可以省很多力气，Arch 系就是最好的选择。Manjaro 是 Arch 的衍生版，却比 Arch 安装和配置容易得多，几乎属于开箱即用型，从博客创建至今的三年一直都很可靠。但是从年少起就喜欢原版 Arch，也曾经在 Arch + i3wm 的环境下使用过一整年，虽然也有滚挂过的体验，好在当时有大把的时间和精力来排错，也算是一段美好的回忆。所以，当我决定将博客迁移到 Arch 上时，我并没有太多的顾虑。</p>
 
-<p>这篇博文不是技术帖，只是一个简短的记录，因此不会谈论太多配置的问题。大致上，这次使用了 budgie desktop，比几年前配置 i3 容易太多了。i3 固然很简洁，不过跑在 vm 上还是缺乏灵活性，何况我还没有保留从前写过的 dot 文件，从头再来，实在是折腾不动了。截止写这则帖子的此刻，iforester 和它的搭建环境已经迁移完成，我认为没有太大的需要调整的地方了。再一次回到 Arch，偶然会想起从前在岛城，在图书馆机房的那些日子，夏天漫长又炙热，我年轻又迷茫。现在我痴长了几岁，也不好意思再当自己还是个少年了，我却能感觉到自己比从前通透一些，尽管只是一些，都不是微不足道的成长，值得我珍惜，值得我继续去内观自省。</p>
+<p>这篇博文不是技术帖，只是一个简短的记录，因此不会谈论太多配置的问题。大致上，这次使用了 budgie desktop，比几年前配置 i3 容易太多了。i3 固然很简洁，不过跑在 vm 上还是缺乏灵活性，何况我还没有保留从前写过的 dot 文件，从头再来，实在是折腾不动了。截止写这则帖子的此刻，iForester 和它的搭建环境已经迁移完成，我认为没有太大的需要调整的地方了。再一次回到 Arch，偶然会想起从前在岛城，在图书馆机房的那些日子，夏天漫长又炙热，我年轻又迷茫。现在我痴长了几岁，也不好意思再当自己还是个少年了，我却能感觉到自己比从前通透一些，尽管只是一些，都不是微不足道的成长，值得我珍惜，值得我继续去内观自省。</p>
 
   
 </article>
