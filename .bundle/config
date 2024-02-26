@@ -1,3 +1,4 @@
 ---
-BUNDLE_PATH: "/home/runner/work/blogtest/blogtest/vendor/bundle"
+BUNDLE_PATH: "/home/runner/work/likchung.github.io/likchung.github.io/vendor/bundle"
 BUNDLE_JOBS: "4"
+BUNDLE_DEPLOYMENT: "true"
