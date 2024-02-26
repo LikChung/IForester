@@ -34,7 +34,6 @@ jobs:
     - name: Transfer
       run: |
         cp -rf /home/runner/work/likchung.github.io/likchung.github.io/_site /home/runner/work/likchung.github.io/likchung.github.io/docs
-        rm /home/runner/work/likchung.github.io/likchung.github.io/docs/redirects
 
     - name: Commit and push
       run: |
