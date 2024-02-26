@@ -1,0 +1,48 @@
+# Workflow name
+name: build-and-deploy-blog
+
+# Triger for workflow
+on:
+  workflow_dispatch: # Mannually publish
+  # Alternatively, publish whenever changes are merged to the 'main' branch.
+  push:
+    branches: [ 'main' ]
+
+jobs:
+  build-and-depoly: # Single job
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository # Pull code to VM
+      uses: actions/checkout@v3
+
+    - name: Setup Ruby
+      uses: ruby/setup-ruby@55283cc23133118229fd3f97f9336ee23a179fcf # v1.146.0
+      with:
+        ruby-version: '3.2'
+        bundler-cache: true # Runs 'bundle install' and caches installed gems automatically.
+
+    # Update dependencies
+    #- name: Update dependencies
+    #  run: bundle update
+    
+    - name: Build blog
+      run: |
+        JEKYLL_ENV=production 
+        bundle exec jekyll build
+    
+    - name: Transfer
+      run: |
+        cp -rf /home/runner/work/likchung.github.io/likchung.github.io/_site /home/runner/work/likchung.github.io/likchung.github.io/docs
+        rm /home/runner/work/likchung.github.io/likchung.github.io/docs/redirects
+
+    - name: Commit and push
+      run: |
+        git config --global user.name 'LikChung'
+        git config --global user.email 'zhong033@gmail.com'
+        git add -A
+        git commit -m 'Add an article' || echo 'No changes to commit'
+        git push
+
+
+
