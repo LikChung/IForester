@@ -33,7 +33,7 @@ jobs:
     
     - name: Transfer
       run: |
-        cp -rf /home/runner/work/likchung.github.io/likchung.github.io/_site /home/runner/work/likchung.github.io/likchung.github.io/docs
+        cp -rf /home/runner/work/IForester/IForester/_site /home/runner/work/IForester/IForester/docs
 
     - name: Commit and push
       run: |
