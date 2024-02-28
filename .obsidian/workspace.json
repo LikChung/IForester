@@ -1,0 +1,158 @@
+{
+  "main": {
+    "id": "69bd9ae52a3dc8d7",
+    "type": "split",
+    "children": [
+      {
+        "id": "d6e2ba52680a98b7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "eb83e811ff332a1b",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c21bc88c5883a843",
+    "type": "split",
+    "children": [
+      {
+        "id": "1b20dc3099b76dcf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8c26df8c9ee9a840",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "80675ce1b33c52ba",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "4ba54c725f5fc785",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "607a80833088c6e0",
+    "type": "split",
+    "children": [
+      {
+        "id": "2a8e47d95c23cd3f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "790b458f7ff59457",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "2b886bf4043fd402",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "0917db98ad52c1d1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {}
+            }
+          },
+          {
+            "id": "1e6e2a00c1cb7580",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false
+    }
+  },
+  "active": "eb83e811ff332a1b",
+  "lastOpenFiles": [
+    "note/_posts/2023-10-05-Install miniOS on vmware.md",
+    "_drafts/YYYY-MM-DD-Note.md",
+    "note/_posts/2020-10-15-cmd of firewalld.md",
+    "_drafts/YYYY-MM-DD-Diary.md",
+    "_drafts/Untitled-1.md",
+    "_drafts/Kris0406.md",
+    "_drafts/Kris 0310.md",
+    "_drafts/Kris 0305.md",
+    "_drafts/Kris.md",
+    "diary/_posts/2020-10-04-farewell tsingtao.md",
+    "2024-02-28.md",
+    "about.md",
+    "404.md",
+    "README.md",
+    "Untitled.canvas",
+    "diary/_posts/2020-11-03-only you can hear.md",
+    "diary/_posts/2021-01-24-trivia.md"
+  ]
+}
