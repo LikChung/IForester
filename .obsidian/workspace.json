@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "diary/_posts/2022-03-05-Free again.md",
+                "file": "note/_posts/2024-03-01-Chandler's method.md",
                 "mode": "source",
                 "source": true
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "diary/_posts/2022-03-05-Free again.md",
+                "file": "note/_posts/2024-03-01-Chandler's method.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "diary/_posts/2022-03-05-Free again.md",
+                "file": "note/_posts/2024-03-01-Chandler's method.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -114,7 +114,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "diary/_posts/2022-03-05-Free again.md"
+                "file": "note/_posts/2024-03-01-Chandler's method.md"
               }
             }
           },
@@ -145,6 +145,18 @@
   },
   "active": "eb83e811ff332a1b",
   "lastOpenFiles": [
+    "note/_posts/2022-04-04-Yi Lei.md",
+    "note/_posts/2024-03-01-Chandler's method.md",
+    "note/_posts/2023-03-02-Norwegian wood.md",
+    "note/_posts/2023-10-05-Install miniOS on vmware.md",
+    "assets/img/blog/desktop.jpg",
+    "assets/img/blog/IMG_2492(1)_min.jpg",
+    "diary/_posts/2022-03-20-until your heart breaks.md",
+    "diary/_posts/2022-03-05-Free again.md",
+    "diary/_posts/2022-05-07-Self-deception.md",
+    "diary/_posts/2023-08-02-Migration to arch linux.md",
+    "assets/img/blog/Kwun Tong.jpg",
+    "note/_posts/2023-03-02-My cheesecake shaped poverty.md",
     "docs/docs/redirects.json",
     "docs/docs/note/2024-03-01-Chandler's-method/index.html",
     "docs/docs/note/2024-03-01-Chandler's-method",
@@ -155,7 +167,6 @@
     "docs/docs/docs/note/2023-03-02-My-cheesecake-shaped-poverty/index.html",
     "docs/docs/docs/note/2022-08-02-Intimacy/index.html",
     "docs/docs/docs/note/2022-07-06-Random-thoughts/index.html",
-    "docs/docs/docs/note/2022-06-23-Socially-insecure/index.html",
     "docs/docs/docs/assets/img/swipe.svg",
     "docs/docs/docs/assets/img/sidebar-bg.jpg",
     "docs/docs/docs/assets/img/my_blog.jpg",
@@ -163,25 +174,16 @@
     "docs/docs/docs/assets/img/logo.png",
     "docs/docs/docs/assets/img/logo-texture.png",
     "docs/docs/docs/assets/img/blog/unmaintainable.jpg",
-    "docs/docs/docs/assets/img/blog/trivia.jpg",
-    "docs/docs/docs/assets/img/blog/the last conversation.jpg",
-    "docs/docs/docs/assets/img/blog/ssh login.jpg",
     "docs/docs/README.md",
     "_site/docs/README.md",
     "docs/README.md",
     "docs/_site/README.md",
     "_site/README.md",
-    "note/_posts/2024-03-01-Chandler's method.md",
-    "note/_posts/2023-03-02-My cheesecake shaped poverty.md",
-    "diary/_posts/2022-05-07-Self-deception.md",
     "diary/_posts/2022-02-19-Plague.md",
-    "diary/_posts/2022-03-05-Free again.md",
-    "diary/_posts/2022-03-20-until your heart breaks.md",
     "diary/_posts/2022-04-21-I just don't belong here.md",
     "note/_posts/2020-10-15-cmd of firewalld.md",
     "note/_posts/2020-10-17-ssh login.md",
     "note/_posts/2022-03-15-Living sacrifice.md",
-    "note/_posts/2022-04-04-Yi Lei.md",
     "_drafts/Kris 0310.md",
     "_drafts/Kris.md",
     "_drafts/Kris0406.md",
@@ -189,8 +191,6 @@
     "note/_posts/2022-06-23-Socially insecure.md",
     "note/_posts/2022-06-02-Intimate.md",
     "_drafts/YYYY-MM-DD-Diary.md",
-    "diary/_posts/2023-08-02-Migration to arch linux.md",
-    "diary/_posts/2022-03-23-fragments.md",
     "Untitled.canvas"
   ]
 }

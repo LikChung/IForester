@@ -3,9 +3,9 @@ layout: post
 title: 钱德勒方式
 categories: [note]
 description: > 
-    作者村上春树，林少华译，发表于《村上朝日堂 嗨嗬！》。写论文卡壳或根本不想写的时候，想起村上曾多次在不同场合及文章中谈到他的创作姿态，概括起来，即本文中讲述的Chandler's method。于是找来这篇文章看看，读罢颇感安慰，也许我也可以学一学？
+    作者村上春树，译者林少华，发表于《村上朝日堂 嗨嗬！》。写论文卡壳或根本不想写的时候，想起村上曾多次在不同场合及文章中谈到他的创作姿态，概括起来，即本文中讲述的Chandler's method。于是找来这篇文章看看，读罢颇感安慰，也许我也可以学一学？
 
-image: 
+image: /assets/img/blog/desktop.jpg
 sitemap: true
 ---
 

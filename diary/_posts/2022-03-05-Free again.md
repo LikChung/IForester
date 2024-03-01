@@ -5,7 +5,7 @@ categories: [diary]
 description: > 
     没有料到遭遇又一次隔离，好在只有短短七天，熬过去便释怀了。
 
-image: /assets/img/blog/
+image: /assets/img/blog/Kwun Tong.jpg
 sitemap: true
 ---
 
