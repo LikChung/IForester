@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "note/_posts/2024-03-01-Chandler's method.md",
+                "file": "diary/_posts/2022-03-05-Free again.md",
                 "mode": "source",
                 "source": true
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "note/_posts/2024-03-01-Chandler's method.md",
+                "file": "diary/_posts/2022-03-05-Free again.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "note/_posts/2024-03-01-Chandler's method.md",
+                "file": "diary/_posts/2022-03-05-Free again.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -114,7 +114,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "note/_posts/2024-03-01-Chandler's method.md"
+                "file": "diary/_posts/2022-03-05-Free again.md"
               }
             }
           },
@@ -145,6 +145,8 @@
   },
   "active": "eb83e811ff332a1b",
   "lastOpenFiles": [
+    "note/_posts/2024-03-01-Chandler's method.md",
+    "note/_posts/2023-03-02-My cheesecake shaped poverty.md",
     "diary/_posts/2022-05-07-Self-deception.md",
     "diary/_posts/2022-02-19-Plague.md",
     "diary/_posts/2022-03-05-Free again.md",
@@ -154,7 +156,6 @@
     "note/_posts/2020-10-17-ssh login.md",
     "note/_posts/2022-03-15-Living sacrifice.md",
     "note/_posts/2022-04-04-Yi Lei.md",
-    "note/_posts/2024-03-01-Chandler's method.md",
     "_drafts/Kris 0310.md",
     "_drafts/Kris.md",
     "_drafts/Kris0406.md",
@@ -170,7 +171,6 @@
     "diary/_posts/2020-10-04-farewell tsingtao.md",
     "2024-02-28.md",
     "about.md",
-    "404.md",
     "Untitled.canvas"
   ]
 }
