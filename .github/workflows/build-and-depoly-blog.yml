@@ -33,7 +33,7 @@ jobs:
     
     - name: Transfer
       run: |
-        cp -rf /home/runner/work/IForester/IForester/_site /home/runner/work/IForester/IForester/docs
+        cp -rf /home/runner/work/IForester/IForester/_site/* /home/runner/work/IForester/IForester/docs
 
     - name: Commit and push
       run: |
