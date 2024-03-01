@@ -45,7 +45,7 @@ vendor
 .jekyll-cache
 *.gem
 _zip
-#_site
+_site
 /stats.json
 /dist
 /build
