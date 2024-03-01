@@ -1,5 +1,47 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-us"><generator uri="https://jekyllrb.com/" version="4.3.3">Jekyll</generator><link href="https://iforester.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://iforester.me/" rel="alternate" type="text/html" hreflang="en-us" /><updated>2024-02-26T14:25:00+00:00</updated><id>https://iforester.me/feed.xml</id><title type="html">IForester</title><subtitle>A blog of Jerry Chung.
-</subtitle><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><entry><title type="html">How to install MiniOS on VMWare</title><link href="https://iforester.me/note/2023-10-05-Install-miniOS-on-vmware/" rel="alternate" type="text/html" title="How to install MiniOS on VMWare" /><published>2023-10-05T00:00:00+00:00</published><updated>2024-02-26T14:24:09+00:00</updated><id>https://iforester.me/note/Install%20miniOS%20on%20vmware</id><content type="html" xml:base="https://iforester.me/note/2023-10-05-Install-miniOS-on-vmware/"><![CDATA[<p>To install MiniOS on VMWare, please follow the steps below to install MiniOS on VMWare.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-us"><generator uri="https://jekyllrb.com/" version="4.3.3">Jekyll</generator><link href="https://iforester.me/feed.xml" rel="self" type="application/atom+xml" /><link href="https://iforester.me/" rel="alternate" type="text/html" hreflang="en-us" /><updated>2024-03-01T11:03:36+00:00</updated><id>https://iforester.me/feed.xml</id><title type="html">IForester</title><subtitle>A blog of Jerry Chung.
+</subtitle><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><entry><title type="html">钱德勒方式</title><link href="https://iforester.me/note/2024-03-01-Chandler's-method/" rel="alternate" type="text/html" title="钱德勒方式" /><published>2024-03-01T00:00:00+00:00</published><updated>2024-03-01T11:03:11+00:00</updated><id>https://iforester.me/note/Chandler&apos;s%20method</id><content type="html" xml:base="https://iforester.me/note/2024-03-01-Chandler&apos;s-method/"><![CDATA[<p>很久以前在一本书中看到一篇莱蒙德·钱德勒<sup id="fnref:1" role="doc-noteref"><a href="#fn:1" class="footnote" rel="footnote">1</a></sup>谈小说写作技巧的文章。当时内容记得很确切，但后来几乎忘光了，毕竟时间过去了很久。因觉得内容十分有趣，很想再读一遍，却无论如何也想不起出处。常有这样的事。尽管记忆中觉得好，而怎么个好法却想不出。</p>
+
+<p>不过那篇文章中有一点至今仍记得。当然啰，这点也仅仅限于记忆，细节是否准确则无把握，错了请多包涵。但既然我有那样的记忆，且有那样记忆的我存在于世，那么记忆自然也就好端端存在了。这是由不得自己的。</p>
+
+<p>不管怎样，我姑且称它为钱德勒方式。</p>
+
+<p>首先要选个好的写字台，钱德勒说，要选定适合自己写文章的写字台。台面上稿纸（美国没有稿纸，不过类似的东西是有的）、自来水笔和资料等要一应俱全。摆得整整齐齐固然没有必要，但必须保持可以随时投入工作的状态。</p>
+
+<p>其次，每天要坐在台前度过一定的——例如两个小时——时间。倘这两个小时能挥笔写出文章，自然无任何问题；但不可能那么顺利，一行也写不出的日子也是有的。有时候想写却死活写不出而索性放去一边，又有时候压根儿没心思写，还有时候直觉告诉你今天最好什么都别写（尽管极少出现）——那种时候如何是好呢？</p>
+
+<p>钱德勒告诉我们：纵然一行写不出，也务必坐在写字台前，反正要在写字台前度过两个小时！</p>
+
+<p>那时间里用不着握笔作出写文章的努力。老老实实发呆即可。其他事也不要做，不要看书、翻杂志、听音乐、画画、逗猫玩或跟谁说话。必须静静保持想写即写那样的姿态。即便什么也没写，注意力也要和写时一样集中。</p>
+
+<p>这样，就算那时彻底卡壳，也迟早会时来运转，又能写出东西。心焦气躁轻举妄动是什么也得不到的。这就是钱德勒的模式。</p>
+
+<p>我比较中意这一想法。作为姿态无可挑剔。而不大喜欢——当然这是我个人好恶问题——像欧内斯特·海明威那样每次发生战争都或飞到外国、或爬到非洲山上、或在加勒比海边钓大旗鱼来获取小说素材。那样子同电视上的「✕ ✕ 专题报道」的构思有什么根本区别呢！那样写东西，势必变本加厉地求助于素材。</p>
+
+<p>相比之下，「就那样乖乖地在写字台前待两个小时，转机总会出现」这一方式作为思想也够地道。不花钱，不费事，不给别人添麻烦。尤其不依赖外部条件这点委实孤高得可取。</p>
+
+<p>我原本就喜欢发呆。写小说时大体采取这种钱德勒方式。总之每天坐在写字台前，写得出也好写不出也好，反正在写字台前发呆两个钟头。</p>
+
+<p>发呆这东西说简单就简单，说麻烦也够麻烦，的确需要某种诀窍。倒也算不上是「哈欠指南」，反正大致写一下自己的发呆方法。首先双手托腮，用两拇指顶住下巴底端，小指按住眼角。然后放松脖颈，微妙地错开双目焦点。幸好我右眼视力为0.08，左眼0.5，所以不必刻意努力，只要放松脖颈，焦点自然错开，视野一片模糊。</p>
+
+<p>时而突然想起似的略微换个姿势，但基本以此状态度过一定的时间。我的写字台前有窗，窗对面有一千坪<sup id="fnref:2" role="doc-noteref"><a href="#fn:2" class="footnote" rel="footnote">2</a></sup>左右广阔的空地，本来是医院建筑用地，但建筑许可证下不来，就那样扔着不管了，于是芒草和一枝黄花<sup id="fnref:3" role="doc-noteref"><a href="#fn:3" class="footnote" rel="footnote">3</a></sup>在那里展开激烈的竞争。这么着，我大多时候以空漠的视线似看非看地看着随风摇曳的芒草和一枝黄花。</p>
+
+<p>如此时间久了，觉得脑浆就像做薄饼的面团一样凝聚起来。总有这样的错觉。面团没有搅拌均匀，以致烙出的饼整张疙疙瘩瘩的——便是这样的面团。头往后一歪，那疙疙瘩瘩的脑浆便咕噜噜向后脑勺移动，而向前低头时又同样咕噜噜涌来脑门。因为有趣，我反复做了好几次。</p>
+
+<p>窗外，一枝黄花和芒草不断随风摇曳。狗来了，又离去。飞机飞来。现在是一九八三年的春天，我三十四岁。我坐在写字台前久久发呆，心想也许不久我又会写出什么。此刻则什么也不想写，什么缘故却是不知。</p>
+
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:1" role="doc-endnote">
+      <p>美国硬汉派推理小说作家（1888-1959） <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+    </li>
+    <li id="fn:2" role="doc-endnote">
+      <p>日本土地面积单位。每坪约合 3.3 平方米。 <a href="#fnref:2" class="reversefootnote" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+    </li>
+    <li id="fn:3" role="doc-endnote">
+      <p>一种菊科植物 <a href="#fnref:3" class="reversefootnote" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+    </li>
+  </ol>
+</div>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[作者村上春树，林少华译，发表于《村上朝日堂 嗨嗬！》。写论文卡壳或根本不想写的时候，想起村上曾多次在不同场合及文章中谈到他的创作姿态，概括起来，即本文中讲述的Chandler's method。于是找来这篇文章看看，读罢颇感安慰，也许我也可以学一学？]]></summary></entry><entry><title type="html">How to install MiniOS on VMWare</title><link href="https://iforester.me/note/2023-10-05-Install-miniOS-on-vmware/" rel="alternate" type="text/html" title="How to install MiniOS on VMWare" /><published>2023-10-05T00:00:00+00:00</published><updated>2024-03-01T11:03:11+00:00</updated><id>https://iforester.me/note/Install%20miniOS%20on%20vmware</id><content type="html" xml:base="https://iforester.me/note/2023-10-05-Install-miniOS-on-vmware/"><![CDATA[<p>To install MiniOS on VMWare, please follow the steps below to install MiniOS on VMWare.</p>
 
 <ol>
   <li>
@@ -81,11 +123,11 @@
 
 <p><a href="https://minios.dev/docs/docs/installation/installation-on-usb/">MiniOS Docs: Install on hard disk or USB flash drive</a></p>
 
-<p><a href="https://psrdotcom.blogspot.com/2011/08/running-slax-linux-on-vmware.html">Running SLAX Linux on VMWare</a></p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[MiniOS is a lightweight and fast Debian-based distribution designed for installation on a USB drive. A distinctive feature of MiniOS is its modular approach to system configuration, which allows users to add or remove modules as needed. MiniOS occupies only 350-1660 MB of disk space (depending on the version) and can be run from a USB drive without the need to install it on hard disk.]]></summary></entry><entry><title type="html">博客迁移到 Arch Linux</title><link href="https://iforester.me/diary/2023-08-02-Migration-to-arch-linux/" rel="alternate" type="text/html" title="博客迁移到 Arch Linux" /><published>2023-08-02T00:00:00+00:00</published><updated>2024-02-26T14:24:09+00:00</updated><id>https://iforester.me/diary/Migration%20to%20arch%20linux</id><content type="html" xml:base="https://iforester.me/diary/2023-08-02-Migration-to-arch-linux/"><![CDATA[<p>IForester 是一个静态的博客，它最初的搭建和之后的每一次编译都是在一台运行 Manjaro 的 vm 虚拟机上完成的。为什么不在 host 上建站而非要费力在 vm 上实现呢？因为我只想在 host 配置整洁的开发环境来完成工作需求，而不太愿意安装 jekyll 依赖的那堆东西。如此，vm 作为一个代班，唯一的任务就是编译 jekyll，然后将编译好的静态文件部署到服务器上，不用担心万恶的依赖和胡搅蛮缠的环境配置，我觉得蛮 k.i.s.s. 的。</p>
+<p><a href="https://psrdotcom.blogspot.com/2011/08/running-slax-linux-on-vmware.html">Running SLAX Linux on VMWare</a></p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[MiniOS is a lightweight and fast Debian-based distribution designed for installation on a USB drive. A distinctive feature of MiniOS is its modular approach to system configuration, which allows users to add or remove modules as needed. MiniOS occupies only 350-1660 MB of disk space (depending on the version) and can be run from a USB drive without the need to install it on hard disk.]]></summary></entry><entry><title type="html">博客迁移到 Arch Linux</title><link href="https://iforester.me/diary/2023-08-02-Migration-to-arch-linux/" rel="alternate" type="text/html" title="博客迁移到 Arch Linux" /><published>2023-08-02T00:00:00+00:00</published><updated>2024-03-01T11:03:11+00:00</updated><id>https://iforester.me/diary/Migration%20to%20arch%20linux</id><content type="html" xml:base="https://iforester.me/diary/2023-08-02-Migration-to-arch-linux/"><![CDATA[<p>IForester 是一个静态的博客，它最初的搭建和之后的每一次编译都是在一台运行 Manjaro 的 vm 虚拟机上完成的。为什么不在 host 上建站而非要费力在 vm 上实现呢？因为我只想在 host 配置整洁的开发环境来完成工作需求，而不太愿意安装 jekyll 依赖的那堆东西。如此，vm 作为一个代班，唯一的任务就是编译 jekyll，然后将编译好的静态文件部署到服务器上，不用担心万恶的依赖和胡搅蛮缠的环境配置，我觉得蛮 k.i.s.s. 的。</p>
 
 <p>没错，既然需要解决依赖，找个包管理方便的发行版可以省很多力气，Arch 系就是最好的选择。Manjaro 是 Arch 的衍生版，却比 Arch 安装和配置容易得多，几乎属于开箱即用型，从博客创建至今的三年一直都很可靠。但是从年少起就喜欢原版 Arch，也曾经在 Arch + i3wm 的环境下使用过一整年，虽然也有滚挂过的体验，好在当时有大把的时间和精力来排错，也算是一段美好的回忆。所以，当我决定将博客迁移到 Arch 上时，我并没有太多的顾虑。</p>
 
-<p>这篇博文不是技术帖，只是一个简短的记录，因此不会谈论太多配置的问题。大致上，这次使用了 budgie desktop，比几年前配置 i3 容易太多了。i3 固然很简洁，不过跑在 vm 上还是缺乏灵活性，何况我还没有保留从前写过的 dot 文件，从头再来，实在是折腾不动了。截止写这则帖子的此刻，iForester 和它的搭建环境已经迁移完成，我认为没有太大的需要调整的地方了。再一次回到 Arch，偶然会想起从前在岛城，在图书馆机房的那些日子，夏天漫长又炙热，我年轻又迷茫。现在我痴长了几岁，也不好意思再当自己还是个少年了，我却能感觉到自己比从前通透一些，尽管只是一些，都不是微不足道的成长，值得我珍惜，值得我继续去内观自省。</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="diary" /><summary type="html"><![CDATA[好久没有更新博客，这一次是因为博客迁移到了 Arch Linux 上，信手写个记录。也算是一种自我敦促，敦促自己不要鸽下去了。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/My%20arch%20linux.jpg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/My%20arch%20linux.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">我的呈奶酪蛋糕形状的贫穷</title><link href="https://iforester.me/note/2023-03-02-My-cheesecake-shaped-poverty/" rel="alternate" type="text/html" title="我的呈奶酪蛋糕形状的贫穷" /><published>2023-03-02T00:00:00+00:00</published><updated>2024-02-26T14:24:09+00:00</updated><id>https://iforester.me/note/My%20cheesecake%20shaped%20poverty</id><content type="html" xml:base="https://iforester.me/note/2023-03-02-My-cheesecake-shaped-poverty/"><![CDATA[<p>我们都管那个地方叫 「三角地带」。此外我琢磨不出如何称呼是好。因为那的的确确是个三角形，画上画的一般。我和她就住在那个地方，一九七三年或七四年的事了。</p>
+<p>这篇博文不是技术帖，只是一个简短的记录，因此不会谈论太多配置的问题。大致上，这次使用了 budgie desktop，比几年前配置 i3 容易太多了。i3 固然很简洁，不过跑在 vm 上还是缺乏灵活性，何况我还没有保留从前写过的 dot 文件，从头再来，实在是折腾不动了。截止写这则帖子的此刻，iForester 和它的搭建环境已经迁移完成，我认为没有太大的需要调整的地方了。再一次回到 Arch，偶然会想起从前在岛城，在图书馆机房的那些日子，夏天漫长又炙热，我年轻又迷茫。现在我痴长了几岁，也不好意思再当自己还是个少年了，我却能感觉到自己比从前通透一些，尽管只是一些，都不是微不足道的成长，值得我珍惜，值得我继续去内观自省。</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="diary" /><summary type="html"><![CDATA[好久没有更新博客，这一次是因为博客迁移到了 Arch Linux 上，信手写个记录。也算是一种自我敦促，敦促自己不要鸽下去了。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/My%20arch%20linux.jpg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/My%20arch%20linux.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">我的呈奶酪蛋糕形状的贫穷</title><link href="https://iforester.me/note/2023-03-02-My-cheesecake-shaped-poverty/" rel="alternate" type="text/html" title="我的呈奶酪蛋糕形状的贫穷" /><published>2023-03-02T00:00:00+00:00</published><updated>2024-03-01T11:03:11+00:00</updated><id>https://iforester.me/note/My%20cheesecake%20shaped%20poverty</id><content type="html" xml:base="https://iforester.me/note/2023-03-02-My-cheesecake-shaped-poverty/"><![CDATA[<p>我们都管那个地方叫 「三角地带」。此外我琢磨不出如何称呼是好。因为那的的确确是个三角形，画上画的一般。我和她就住在那个地方，一九七三年或七四年的事了。</p>
 
 <p>虽说是 「三角地带」，可你不要想成是所谓的 delta (三角洲)形状。我们住的 「三角地带」 细细长长，状如楔子。若说得再具体点，请你首先想像出一个正常尺寸的圆圆的奶酪蛋糕，再用厨刀将它均匀地切成十二份，也就是切成有十二道格的钟表盘那个样子。其结果，当然出现十二块尖角为三十度的蛋糕。将其中一块放在盘里，边啜红茶什么的边细细地看。那顶端尖尖的、细细长长的蛋糕片就是我们 「三角地带」 的准确形状。</p>
 
@@ -157,7 +199,7 @@
       <p>Jean-Luc Godard，1930年12月3日—2022年9月13日，法国和瑞士籍导演。 <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
     </li>
   </ol>
-</div>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[冬去春来。春天美妙无比。春天一到，我也好她也好猫也好无不如释重负。四月间铁路有几天罢工。一有罢工，我们真是欢欣鼓舞。一整天一列车都没有。我和她抱着猫到路轨上晒太阳。安静得简直像坐在湖底。我们年轻，新婚不久，阳光免费。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/Railway%20house.jpg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/Railway%20house.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">挪威的森林 第十章节选</title><link href="https://iforester.me/note/2023-03-02-Norwegian-wood/" rel="alternate" type="text/html" title="挪威的森林 第十章节选" /><published>2023-03-02T00:00:00+00:00</published><updated>2024-02-26T14:24:09+00:00</updated><id>https://iforester.me/note/Norwegian%20wood</id><content type="html" xml:base="https://iforester.me/note/2023-03-02-Norwegian-wood/"><![CDATA[<p>１９７０年这一陌生年轮来临了，我的２０岁已算彻底告终，而踏入新的沼泽地带。学年末有考试，我比较轻松地一一过关。因为别无他事，几乎天天到校，即使不特别用功，应付考试也轻而易举。</p>
+</div>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[冬去春来。春天美妙无比。春天一到，我也好她也好猫也好无不如释重负。四月间铁路有几天罢工。一有罢工，我们真是欢欣鼓舞。一整天一列车都没有。我和她抱着猫到路轨上晒太阳。安静得简直像坐在湖底。我们年轻，新婚不久，阳光免费。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/Railway%20house.jpg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/Railway%20house.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">挪威的森林 第十章节选</title><link href="https://iforester.me/note/2023-03-02-Norwegian-wood/" rel="alternate" type="text/html" title="挪威的森林 第十章节选" /><published>2023-03-02T00:00:00+00:00</published><updated>2024-03-01T11:03:11+00:00</updated><id>https://iforester.me/note/Norwegian%20wood</id><content type="html" xml:base="https://iforester.me/note/2023-03-02-Norwegian-wood/"><![CDATA[<p>１９７０年这一陌生年轮来临了，我的２０岁已算彻底告终，而踏入新的沼泽地带。学年末有考试，我比较轻松地一一过关。因为别无他事，几乎天天到校，即使不特别用功，应付考试也轻而易举。</p>
 
 <p>宿舍院内闹了几场纠纷。自成一派的一伙人把安全帽和铁棍藏在宿舍里，结果同管理主任豢养的体育会派系的学生短兵相接，两人受伤，六人被逐出宿舍。这一事件的余波所及，此后每天总有地方吵吵闹闹，宿舍院内始终笼罩着令人窒息的气氛，每个人的神经都绷得紧紧的。结果城门失火殃及池鱼，我也险些惨遭体育会派系学生的殴打，幸亏永泽居中调解，才免受皮肉之苦。总之，是到了退出宿舍的时候。</p>
 
@@ -279,7 +321,7 @@
 
 <p>岂料，我这座构筑在脆弱的假设基础上的幻想之城，由于玲子的一封信而顷刻间土崩瓦解，剩下的惟有死气沉沉的平板地基。我现在必须设法使自己重新站稳。直子的再度恢复也许要花很长时间，而且纵使恢复了，恢复后的她恐怕也比以前还要衰颓虚弱，更没有信心。而我必须使自己适应这种新的局面。当然也不是我坚强起来就能一切都迎刃而解，这我心里清楚。但不管怎样，我现在能做的只有提高自己的士气，只有耐心等待她的康复。</p>
 
-<p>喂，木月！我和你不同，我决心活下去，而且要力所能及地好好活下去。你想必很痛苦，但我也不轻松，不骗你。这也是你留下直子死去造成的！但我绝不抛弃她，因为我喜欢她，我比她顽强，并将变得愈发顽强，变得成熟，变成大人——此外我别无选择。这以前我本想如果可能的话，最好永远十七、十八才好，但现在我不那样想。我已不是十几岁的少年，我已感到自己肩上的责任。喂木月，我已不再是同你在一起时的我，我已经２０岁了！我必须为我的继续生存付出相应的代价！</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[你想必很痛苦，但我也不轻松，不骗你。这也是你留下直子死去造成的！但我绝不抛弃她，因为我喜欢她，我比她顽强，并将变得愈发顽强，变得成熟，变成大人——此外我别无选择。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/Norwegian%20wood.jpg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/Norwegian%20wood.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">關於親密關係</title><link href="https://iforester.me/note/2022-08-02-Intimacy/" rel="alternate" type="text/html" title="關於親密關係" /><published>2022-08-02T00:00:00+00:00</published><updated>2024-02-26T14:24:09+00:00</updated><id>https://iforester.me/note/Intimacy</id><content type="html" xml:base="https://iforester.me/note/2022-08-02-Intimacy/"><![CDATA[<p>親密關係中，真正意義上的親近需要跨過一個必然會有的，真實抗拒的部分。我們都知道在戀愛初期，人們會有一種和伴侶高度融合的體驗，有人甚至可以做到為對方去死。但這種親密很脆弱，因為它指向的是一個理想客體，並體驗到了一個與之關聯的理想自我，這是熱戀時才會有的特殊體驗，本質上它是兩個人的自戀借助對方實現了一種共同的滿足。</p>
+<p>喂，木月！我和你不同，我决心活下去，而且要力所能及地好好活下去。你想必很痛苦，但我也不轻松，不骗你。这也是你留下直子死去造成的！但我绝不抛弃她，因为我喜欢她，我比她顽强，并将变得愈发顽强，变得成熟，变成大人——此外我别无选择。这以前我本想如果可能的话，最好永远十七、十八才好，但现在我不那样想。我已不是十几岁的少年，我已感到自己肩上的责任。喂木月，我已不再是同你在一起时的我，我已经２０岁了！我必须为我的继续生存付出相应的代价！</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[你想必很痛苦，但我也不轻松，不骗你。这也是你留下直子死去造成的！但我绝不抛弃她，因为我喜欢她，我比她顽强，并将变得愈发顽强，变得成熟，变成大人——此外我别无选择。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/Norwegian%20wood.jpg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/Norwegian%20wood.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">關於親密關係</title><link href="https://iforester.me/note/2022-08-02-Intimacy/" rel="alternate" type="text/html" title="關於親密關係" /><published>2022-08-02T00:00:00+00:00</published><updated>2024-03-01T11:03:11+00:00</updated><id>https://iforester.me/note/Intimacy</id><content type="html" xml:base="https://iforester.me/note/2022-08-02-Intimacy/"><![CDATA[<p>親密關係中，真正意義上的親近需要跨過一個必然會有的，真實抗拒的部分。我們都知道在戀愛初期，人們會有一種和伴侶高度融合的體驗，有人甚至可以做到為對方去死。但這種親密很脆弱，因為它指向的是一個理想客體，並體驗到了一個與之關聯的理想自我，這是熱戀時才會有的特殊體驗，本質上它是兩個人的自戀借助對方實現了一種共同的滿足。</p>
 
 <p>隨著時間的推移，關係的遞進，雙方的理想化濾鏡就會去除掉，這時候就要面對一個赤裸裸的真實的人，面對那樣一個可能有著瑕疵和問題的人，它會直接威脅到一個人的自戀——當對方不再是理想客體的時候，我們也就不再是理想自我，我們也就無法藉著對方去進入一種浪漫敘事，自我感動。有人甚至會進入一種自戀防衛，會對伴侶產生強烈的厭棄和想要疏離，因為那個真實個體威脅著一個人心中的理想客體——與那個真實的人重合就會被污染，所以想要擺脫。</p>
 
@@ -287,7 +329,7 @@
 
 <p>很多人不相信愛情，是因為這個階段的體驗佐證了自己的想法。有些不能夠跨過，是因為一開始就選擇了錯誤的人；有些不能夠跨過，是因為自己的遲疑和恐懼；還有些人不能夠跨越，是因為衝突和隔閡導致的情感關閉。最難以跨過的是自戀的阻抗，有誰會相信愛情這件事是需要學習的，人們只想要各種簡化的真理，只想倨傲的用個人的有限體驗，對這個接近無窮的情感領域，做出簡單而終極的個人解釋。</p>
 
-<p>而那些跨過這個階段的人，會有完全不同的感覺，會在那個早已熟悉無比，普通至極的伴侶身上，感受到毫不動搖的依戀和信任，依然渴望分享和鏈接。和第一階段不同的是，那不再是一種浪漫敘事，它不再是單純的滿足自戀，它從一人關係變成了二人關係，變成了”我們之間“，這是跨越第二階段才會有的體驗。</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[那不再是一種浪漫敘事，它不再是單純的滿足自戀，它從一人關係變成了二人關係，變成了”我們之間“。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/Relationship.jpg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/Relationship.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">小杂感</title><link href="https://iforester.me/note/2022-07-06-Random-thoughts/" rel="alternate" type="text/html" title="小杂感" /><published>2022-07-06T00:00:00+00:00</published><updated>2024-02-26T14:24:09+00:00</updated><id>https://iforester.me/note/Random%20thoughts</id><content type="html" xml:base="https://iforester.me/note/2022-07-06-Random-thoughts/"><![CDATA[<p>蜜蜂的刺，一用即喪失了它自己的生命；犬儒的刺，一用則茍延了他自己的生命。他們就是如此不同。</p>
+<p>而那些跨過這個階段的人，會有完全不同的感覺，會在那個早已熟悉無比，普通至極的伴侶身上，感受到毫不動搖的依戀和信任，依然渴望分享和鏈接。和第一階段不同的是，那不再是一種浪漫敘事，它不再是單純的滿足自戀，它從一人關係變成了二人關係，變成了”我們之間“，這是跨越第二階段才會有的體驗。</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[那不再是一種浪漫敘事，它不再是單純的滿足自戀，它從一人關係變成了二人關係，變成了”我們之間“。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/Relationship.jpg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/Relationship.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">小杂感</title><link href="https://iforester.me/note/2022-07-06-Random-thoughts/" rel="alternate" type="text/html" title="小杂感" /><published>2022-07-06T00:00:00+00:00</published><updated>2024-03-01T11:03:11+00:00</updated><id>https://iforester.me/note/Random%20thoughts</id><content type="html" xml:base="https://iforester.me/note/2022-07-06-Random-thoughts/"><![CDATA[<p>蜜蜂的刺，一用即喪失了它自己的生命；犬儒的刺，一用則茍延了他自己的生命。他們就是如此不同。</p>
 
 <p>約翰穆勒說：專制使人們變成冷嘲。而他竟不知道共和使人們變成沉默。</p>
 
@@ -323,7 +365,7 @@
 
 <p>一見短袖子，立刻想到白臂膊，立刻想到全裸體，立刻想到生殖器，立刻想到性交，立刻想到雜交，立刻想到私生子。中國人的想像惟在這一層能夠如此躍進。</p>
 
-<p>九月二十四日</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[鲁迅的《小杂感》，几乎算是金句集。最近听闻香港各大公共图书馆开始下架鲁迅的小说、散文、杂文，而至于内地课本大幅度删减鲁迅的作品，也早已不是新鲜事。曾经，他的文字被当作革命者讨伐旧时代的檄文，如今，那些文字完完整整适用于当下，成为社会不稳定因素，真黑色幽默。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/dark%20sea.jpeg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/dark%20sea.jpeg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">中国人为什么没有安全感</title><link href="https://iforester.me/note/2022-06-23-Socially-insecure/" rel="alternate" type="text/html" title="中国人为什么没有安全感" /><published>2022-06-23T00:00:00+00:00</published><updated>2024-02-26T14:24:09+00:00</updated><id>https://iforester.me/note/Socially%20insecure</id><content type="html" xml:base="https://iforester.me/note/2022-06-23-Socially-insecure/"><![CDATA[<p>一天早晨，格里高尔从睡梦中醒来，发现自己变成了一只巨大的甲虫。他仰面躺看，坚硬的甲壳抵着床板，抬头看了看，发现自己有许多只腿在眼前舞动，“天哪，我出了什么事啦？”</p>
+<p>九月二十四日</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[鲁迅的《小杂感》，几乎算是金句集。最近听闻香港各大公共图书馆开始下架鲁迅的小说、散文、杂文，而至于内地课本大幅度删减鲁迅的作品，也早已不是新鲜事。曾经，他的文字被当作革命者讨伐旧时代的檄文，如今，那些文字完完整整适用于当下，成为社会不稳定因素，真黑色幽默。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/dark%20sea.jpeg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/dark%20sea.jpeg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">中国人为什么没有安全感</title><link href="https://iforester.me/note/2022-06-23-Socially-insecure/" rel="alternate" type="text/html" title="中国人为什么没有安全感" /><published>2022-06-23T00:00:00+00:00</published><updated>2024-03-01T11:03:11+00:00</updated><id>https://iforester.me/note/Socially%20insecure</id><content type="html" xml:base="https://iforester.me/note/2022-06-23-Socially-insecure/"><![CDATA[<p>一天早晨，格里高尔从睡梦中醒来，发现自己变成了一只巨大的甲虫。他仰面躺看，坚硬的甲壳抵着床板，抬头看了看，发现自己有许多只腿在眼前舞动，“天哪，我出了什么事啦？”</p>
 
 <p>一天早晨，王爱国从睡梦中醒来，发现自己手机变成一个巨大的红码。他仰面躺看，冷汗打湿床单，抬头看了看，许多根棉签在眼前舞动，“天哪，我出了什么事啦？”</p>
 
@@ -443,7 +485,7 @@
 
 <p>唐山市公安局连续五年被评为河北省优秀公安基层单位。去年12月4日，还被全国妇联纳入“全国维护妇女儿童权益先进集体”获奖名单。</p>
 
-<p>人们注意到，目前三个排队最火热的地方：上海的银行，唐山的公安局，美帝大使馆。</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[作者：李承鹏，文章转载自微信公众号“李大眼的李大眼”]]></summary></entry><entry><title type="html">为什么你难以建立起亲密关系？</title><link href="https://iforester.me/note/2022-06-02-Intimate/" rel="alternate" type="text/html" title="为什么你难以建立起亲密关系？" /><published>2022-06-02T00:00:00+00:00</published><updated>2024-02-26T14:24:09+00:00</updated><id>https://iforester.me/note/Intimate</id><content type="html" xml:base="https://iforester.me/note/2022-06-02-Intimate/"><![CDATA[<p>我们此刻的感情经历，在早年就埋下了种子。那么，假如我们的成长不能给我们以足够的安全感，是不是我们的每一段感情，都要在惴惴不安中度过？</p>
+<p>人们注意到，目前三个排队最火热的地方：上海的银行，唐山的公安局，美帝大使馆。</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[作者：李承鹏，文章转载自微信公众号“李大眼的李大眼”]]></summary></entry><entry><title type="html">为什么你难以建立起亲密关系？</title><link href="https://iforester.me/note/2022-06-02-Intimate/" rel="alternate" type="text/html" title="为什么你难以建立起亲密关系？" /><published>2022-06-02T00:00:00+00:00</published><updated>2024-03-01T11:03:11+00:00</updated><id>https://iforester.me/note/Intimate</id><content type="html" xml:base="https://iforester.me/note/2022-06-02-Intimate/"><![CDATA[<p>我们此刻的感情经历，在早年就埋下了种子。那么，假如我们的成长不能给我们以足够的安全感，是不是我们的每一段感情，都要在惴惴不安中度过？</p>
 
 <p>然而，正是因为明白了我们此刻在亲密关系中的表现与成长经历的密切联系，我们才能包容理解亲密关系中的伴侣。毕竟没有完满的成长，走入亲密关系的我们都有伤痕，也正因为如此，每一段亲密关系都是学习的过程。</p>
 
@@ -515,7 +557,7 @@
 
 <p>在这种情况下，为了留住那个他所爱的人，他可能会变得小心翼翼，对他所爱的人唯唯诺诺，却不知道，他自己的这种完全丢失了自己的状态，会让对方感觉无法触碰到真正的他，从而失去对他的信任。</p>
 
-<p>最终导致在这段关系中，彼此离真实的自己越来越远，最后可能会因双方都无法承受这种经过伪装的关系，而使关系破裂。</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[作者未知，转自麦墨心理公众号。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/intimate.jpg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/intimate.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">如何编写无法维护的代码</title><link href="https://iforester.me/note/2022-05-25-Unmaintainable/" rel="alternate" type="text/html" title="如何编写无法维护的代码" /><published>2022-05-25T00:00:00+00:00</published><updated>2024-02-26T14:24:09+00:00</updated><id>https://iforester.me/note/Unmaintainable</id><content type="html" xml:base="https://iforester.me/note/2022-05-25-Unmaintainable/"><![CDATA[<h2 id="简介">简介</h2>
+<p>最终导致在这段关系中，彼此离真实的自己越来越远，最后可能会因双方都无法承受这种经过伪装的关系，而使关系破裂。</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[作者未知，转自麦墨心理公众号。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/intimate.jpg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/intimate.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">如何编写无法维护的代码</title><link href="https://iforester.me/note/2022-05-25-Unmaintainable/" rel="alternate" type="text/html" title="如何编写无法维护的代码" /><published>2022-05-25T00:00:00+00:00</published><updated>2024-03-01T11:03:11+00:00</updated><id>https://iforester.me/note/Unmaintainable</id><content type="html" xml:base="https://iforester.me/note/2022-05-25-Unmaintainable/"><![CDATA[<h2 id="简介">简介</h2>
 
 <blockquote>
   <p>永远不要（把自己遇到的问题）归因于（他人的）恶意，这恰恰说明了（你自己的）无能。——拿破仑</p>
@@ -1211,74 +1253,4 @@ _z // local_var OK
 
 <h3 id="31-到处可写无处可读">31. 到处可写，无处可读</h3>
 
-<p>至少要把一个变量弄成这样：到处被设置，但是几乎没有哪里用到它。不幸的是，现代编译器通常会阻止你做相反的事：到处读，没处写。不过你在 C 或 C++ 里还是可以这样做的。</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[如何编写无法维护的代码，让自己稳拿铁饭碗 ;-) ，深入浅出讲解了一套实用生存技能，涵盖技术层面和职场小tips。原博文发布于：Roedy Green's Mindproducts，老码农翻译，略有删节。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/unmaintainable.jpg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/unmaintainable.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">待人要真诚吗？</title><link href="https://iforester.me/note/2022-05-17-Do-we-need-sincerity/" rel="alternate" type="text/html" title="待人要真诚吗？" /><published>2022-05-17T00:00:00+00:00</published><updated>2024-02-26T14:24:09+00:00</updated><id>https://iforester.me/note/Do%20we%20need%20sincerity</id><content type="html" xml:base="https://iforester.me/note/2022-05-17-Do-we-need-sincerity/"><![CDATA[<p>最近翻《安娜•卡列尼娜》，开始重新思考这个问题。</p>
-
-<p>安娜在贝特西家的晚宴上，和弗龙斯基过分亲密了，亲密得满厅客人都觉得他们有失检点。只有安娜的丈夫卡列宁，装作什么事情都没发生，照常谈笑风生。</p>
-
-<p>那天晚上，安娜没有跟卡列宁一块儿回家。卡列宁回家后，看了半天书，踱了半天步，左思右想该怎么跟安娜谈，直到过了凌晨一点，安娜才回来。</p>
-
-<p>安娜到家后，卡列宁想和她开诚布公地谈谈。卡列宁这个晚上，可以说相当真诚，无论是一个人在房间来回踱步时，还是在安娜回来后。他一方面想如实地表露自己的担忧和对安娜的提醒，另一方面又担心是嫉妒在作怪。他甚至把这一点都告诉了安娜，“你也知道，我认为嫉妒是一种屈辱的、卑劣的感情”，“今晚你和弗龙斯基伯爵的过分热烈的谈话，引起了大家的注意”。</p>
-
-<p>安娜拒绝承认，装作什么都不知道。于是，卡列宁又谈到良心和上帝，“我们的生活，不是凭人，而是凭上帝结合起来的”。</p>
-
-<p>卡列宁不可谓不真诚，但是，这样真的就好吗？</p>
-
-<p>后来，安娜难产，差点死掉，弥留之际恳求卡列宁原谅她、饶恕弗龙斯基。卡列宁答应了。但安娜并没有死，养了几天，又慢慢好转了。卡列宁找到弗龙斯基，真诚地谈了一番话。这种真诚简直可怕了——听了他的谈话，弗龙斯基回家不久就要自杀。</p>
-
-<p>有两个问题：一、卡列宁是不是真诚的？二、真诚是不是绝对必要的？</p>
-
-<p>对第一个问题，我觉得卡列宁不是真诚的。——哪怕他极力想真诚、真诚地渴望真诚，但他也没有做到真诚。</p>
-
-<p>这话有点绕。一个人想真诚待人，他还有可能不真诚吗？——是的。当一个人不够了解自己、了解他人的时候，无论他多么想真诚，都是做不到的。“真诚”不仅是一种意愿，还是一种能力。这种能力不仅牵涉到态度和情感，还牵涉到智识和理性。</p>
-
-<p>为什么说卡列宁不真诚？</p>
-
-<p>当天晚上，在贝特西家里，别人都注意到安娜有失体统，为什么卡列宁还装作若无其事的样子？如果他真诚，当时不应该发发脾气吗？或者表露一下不满不快？</p>
-
-<p>的确，嫉妒可能是一种“屈辱的、卑劣的感情”，就像卡列宁所认为的那样。只是，仅仅认识到这一点是不够的。还应该了解，在短期内，它是一种变化不大的、稳定的特质。就像高血压，并不会因为你知道高血压不好，不希望高血压，你的血压就能降下去。哪怕你知道嫉妒是“屈辱的、卑劣的感情”，这也不能改变——至少在短期里——你拥有这种屈辱的、卑劣的感情。</p>
-
-<p>一个嫉妒的人，最好能知道“我是嫉妒的”，“不管嫉妒是否屈辱、卑劣，我常常生起这种感情”。将嫉妒看作“屈辱的、卑劣的”，是一种评价；而自己是否嫉妒、碰到什么事情会嫉妒、嫉妒多深，是一种事实。</p>
-
-<p>首要的，是认清事实。评价是次要的。如果把评价看成首要，就会因为评价而罔顾事实。在短期，你的嫉妒并不会因为你把它看成“屈辱的、卑劣的”而改变。但这种看法，却能在相当程度上让你不敢正视自己的嫉妒，不敢表露嫉妒。</p>
-
-<p>一个人说“羡慕嫉妒恨”的时候，通常不是特别嫉妒的；当他真嫉妒的时候，他说不出口。所以，卡列宁的问题根本不是嫉妒，他是在拿嫉妒当挡箭牌，以表露真诚的方式掩饰更深层次上的不真诚。</p>
-
-<p>这里我们就需要把“真诚”分成两个层面了：作为手段的真诚、作为目的的真诚。卡列宁不敢在众目睽睽之下，表露嫉妒、愠恼，这就是他的不真诚。而他回到家，单独对着安娜“真诚”的时候，他的“真诚”不是目的，只是手段，他是以“真诚”作为一种要挟，目的是换取安娜对他真诚。当真诚是手段而不是目的的时候，就是以在真诚的方式掩饰巨大的不真诚。</p>
-
-<p>这样的谈话，卡列宁为什么不在平时说？而单单在这天晚上？我们可以对别人真诚，但别人是否必须也以真诚回应你？拿真诚来迫使别人交换真诚的时候，这种真诚还纯粹吗？</p>
-
-<p>——那么，假如你不想得到别人的真诚，你付出真诚的目的又是什么呢？如果说真诚本身就是你的目的，再也没有别的目的，那就需要考虑真诚的第三个层面了：你想待别人以真诚，但别人需要你的真诚吗？你的真诚对别人是有益的还是有害的？</p>
-
-<p>真诚还会对人有害吗？——那当然。卡列宁在安娜难产后，对弗龙斯基说：“我自己承认我起过报复您和她的愿望。当我接到电报的时候，我抱着同样的心情回到这里来，我还要说一句，我渴望她死去……但是我看见她，就饶恕她了。饶恕的幸福向我启示了我的义务。我完全饶恕了。我要把另一边脸也给人打，要是人家把我的上衣拿去，我就连衬衣也给他。我只祈求上帝不要夺去我的这种饶恕的幸福！……”</p>
-
-<p>你得到了“饶恕的幸福”，而别人得到了“罪”。你越是饶恕，就越意味着别人有罪。</p>
-
-<p>同样的道理，假如你不为了什么，就是要真诚，真诚就是你的目的，那你有可能把别人置于一种尴尬甚至难堪的境地：别人要回报你以真诚吗？回报的话，实在有难处，不回报的话，别人的良心又受折磨，觉得似乎有负于你。那么，你的真诚实际上是别人并不需要的，它给你带来了看上去的美德，却给别人带来了负担和压力。尤其是在交情远远没达到那一步的时候，过度的真诚与袒露是危险的、轻浮的。</p>
-
-<p>古人讨论过这个问题，也就是所谓“交浅言深”——有人去见服子，服子不喜欢他。那人走后，别人问服子为什么不喜欢，服子说：这人不认识我，上来就冲我嘿嘿笑，显得跟我很熟的样子，这是狎昵；他说话都是“你”“你”的，不称呼“您”，这是不懂礼貌；我跟他没交情，他却把心里话都跟我说，可见是个随便的人。人家就说：我看恰恰相反，见你就嘿嘿笑，表示这人和气；称呼“你”而不是“您”，表示不见外，随便聊聊，没必要那么正式；没交情却说心里话，说明对你忠诚。</p>
-
-<p>在这个问题上，我更倾向服子的态度。孔子说，“巧言令色，鲜矣仁”。对不熟的人，就表现得这么热情，是“令色”；对没交情的人，就掏心掏肺，是“巧言”；这样的人，热情和掏心掏肺，恐怕很少是目的，多半是手段。他为什么用这种手段？很显然，想逼着你也热情，也掏心掏肺。而且，他既然能轻易地把自己的事情都跟你说，也能轻易地把你的事情都跟别人说。</p>
-
-<p>卡列宁对弗龙斯基的“真诚”，就是典型的“交浅言深”——两人没什么交情，对方甚至是自己的情敌，弗龙斯基更希望卡列宁向自己决斗，但卡列宁没有用决斗的方式，而是用“真诚的饶恕”不战而屈人之兵，直接把弗龙斯基搞崩溃了，要拿着手枪崩自己的心脏。所以你看，真诚是多么可怕的武器。</p>
-
-<p>孔子在相当多的时候，不是当面评价一个人，而是背后评价。比如评价弟子樊须，“小人哉，樊须也”——他不是樊须在的时候说的，而是樊须刚走，他对别人说的。</p>
-
-<p>那么，这一句“小人哉，樊须也”，是憋到肚子里不说真诚？还是说出来真诚？是当着面说真诚，还是背后说真诚？</p>
-
-<p>人们往往觉得，有看法当面提才叫真诚，背后那叫说闲话——事实恐怕不是这样。一方面，你得考虑别人在情感上能不能接受，另一方面，你得考虑别人在智识上能不能接受。</p>
-
-<p>在情感上能不能接受，不仅跟交流内容有关，也跟交流方式有关。“小人哉”，对樊须来讲，是一种很让他难堪的话，虽然“小人”并不是“卑鄙小人”的意思，而是“庸碌无为，没有追求”的意思，但作为孔门弟子，这足以让樊须羞愧。那么，不要让他当面难堪。让他难堪是为了刺激他奋发，但当面难堪，这个有点重，搞不好会造成心理阴影。背后评价，显得没有那么真诚，正因为显得没有那么真诚，杀伤力打了个折扣。这折扣，恰恰是必要的。自己是否表现出真诚不重要，重要的是，别人需要你多大限度的真诚。</p>
-
-<p>而另一方面，是更重要的——别人在智识上能不能接受。如果别人在智识上不能接受你的看法，那你的真诚往往是无益的，甚至是有害的。</p>
-
-<p>举个最简单的例子：一家三口，孩子得了病，父母二人，一个认为西医能治，中医治不了；一个认为中医能治，西医治不了。那怎么办？——“真诚”并不能让问题解决，越是真诚，冲突越厉害。除非一个人退让了，放弃了，否则会闹得头破血流。</p>
-
-<p>人与人之间，本身就有着价值观、判断力、智识、审美种种方面的差异。越是认识不到这些差异的人，越愿意强调“真诚”，但真诚不是化解问题的办法，所谓“真诚”，往往是呈现价值观、判断力、智识、审美等冲突的导火索。只有在以上诸多方面，两个人的认知水准对等、趣味接近时，真诚才有用。认知上的鸿沟，并不能靠“真诚”来弥合。</p>
-
-<p>“交浅言深”是危险的。因为“交浅”的两个人，往往是处境上有巨大差别的人。处境，既是智识的结果，也在很大程度上影响智识。一个人的生活内容、工作习惯、对世界的认知、对万事万物的理解，通常是和他的处境相吻合的。跳出他的处境来看，他的工作可能毫无意义，他的生活也许没有价值。但是，落在那个处境中，他很有必要赋予自己的生活以意义，赋予自己的工作以价值。当来自不同处境的人，“真诚”地告诉他，他的所做毫无价值，他的苦心经营、劳心费力只是在错误的道路上越走越远，这种“真诚”可能会产生巨大的破坏性而非建设性，它毋宁说是一种倨傲或者残忍，而这倨傲或者残忍，也来自于无知——不能注意到处境的差别造成的短期内难以填平的鸿沟，而天真地相信了主观态度的力量，不知道主观态度的作用在短期内是极其有限的。</p>
-
-<p>也许我们更应该相信漫长时期的真诚。因为在漫长的时期里，一切都有可能改变——尽管那也许相当漫长。</p>
-
-<p>《论语》说，“晏平仲善与人交，久而敬之”。这么一个擅长与人交往的人，却不是一上来就跟人打得火热的人。而是在漫长的时期里，别人才会渐渐对他生起尊敬。</p>
-
-<p>节制与保持距离，可能是真诚的要义。它让真诚避免沦为手段，避免成为急功近利的工具而走向真诚的反面。陶渊明说，“请息交以绝游，世与我而相违”，而千百年来，鲜有人不喜欢陶渊明。他竭力保持的距离，拒人于三径之外的态度，正是他的真诚。</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[作者：王路，文章转自“王路在隐身”微信公众号：i_wanglu。非常有趣的议论，事实上，作为凡人的我们永远无法做到绝对正确——无论真诚与否、何时真诚、对谁真诚。只有时间能证明，“也许我们更应该相信漫长时期的真诚。因为在漫长的时期里，一切都有可能改变——尽管那也许相当漫长。”]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/anna.jpg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/anna.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<p>至少要把一个变量弄成这样：到处被设置，但是几乎没有哪里用到它。不幸的是，现代编译器通常会阻止你做相反的事：到处读，没处写。不过你在 C 或 C++ 里还是可以这样做的。</p>]]></content><author><name>Jerry Chung</name><email>jerry.lik.chung@gmail.com</email></author><category term="note" /><summary type="html"><![CDATA[如何编写无法维护的代码，让自己稳拿铁饭碗 ;-) ，深入浅出讲解了一套实用生存技能，涵盖技术层面和职场小tips。原博文发布于：Roedy Green's Mindproducts，老码农翻译，略有删节。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://iforester.me/assets/img/blog/unmaintainable.jpg" /><media:content medium="image" url="https://iforester.me/assets/img/blog/unmaintainable.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
