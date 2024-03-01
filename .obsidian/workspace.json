@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "6ace38d3326817c2",
+        "id": "86d0e4501a59cec2",
         "type": "tabs",
         "children": [
           {
-            "id": "dde62e69c47c0566",
+            "id": "05efc15ea1a53788",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -81,6 +81,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "docs/README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -97,6 +98,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "docs/README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -107,7 +109,9 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {}
+              "state": {
+                "file": "docs/README.md"
+              }
             }
           },
           {
@@ -135,8 +139,16 @@
       "templates:Insert template": false
     }
   },
-  "active": "dde62e69c47c0566",
+  "active": "8c26df8c9ee9a840",
   "lastOpenFiles": [
+    "_drafts/Kris 0310.md",
+    "_drafts/Kris.md",
+    "_drafts/Kris0406.md",
+    "_drafts/Untitled-1.md",
+    "_drafts/YYYY-MM-DD-Diary.md",
+    "diary/_posts/2023-08-02-Migration to arch linux.md",
+    "diary/_posts/2022-03-20-until your heart breaks.md",
+    "diary/_posts/2021-02-15-2021 spring festival.md",
     "note/_posts/2024-03-01-Chandler's method.md",
     "docs/docs/docs/docs/docs/redirects.json",
     "docs/docs/docs/docs/docs/note/2024-03-01-Chandler's-method/index.html",
@@ -162,10 +174,8 @@
     "note/_posts/2022-04-04-Yi Lei.md",
     "note/_posts/2023-03-02-Norwegian wood.md",
     "note/_posts/2023-10-05-Install miniOS on vmware.md",
-    "diary/_posts/2022-03-20-until your heart breaks.md",
     "diary/_posts/2022-03-05-Free again.md",
     "diary/_posts/2022-05-07-Self-deception.md",
-    "diary/_posts/2023-08-02-Migration to arch linux.md",
     "note/_posts/2023-03-02-My cheesecake shaped poverty.md",
     "docs/docs/README.md",
     "_site/docs/README.md",
@@ -177,11 +187,6 @@
     "note/_posts/2020-10-15-cmd of firewalld.md",
     "note/_posts/2020-10-17-ssh login.md",
     "note/_posts/2022-03-15-Living sacrifice.md",
-    "_drafts/Kris 0310.md",
-    "_drafts/Kris.md",
-    "_drafts/Kris0406.md",
-    "_drafts/YYYY-MM-DD-Note.md",
-    "note/_posts/2022-06-23-Socially insecure.md",
     "Untitled.canvas"
   ]
 }
