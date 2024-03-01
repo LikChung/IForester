@@ -11,8 +11,12 @@
             "id": "eb83e811ff332a1b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {}
+              "type": "markdown",
+              "state": {
+                "file": "diary/_posts/2022-03-05-Free again.md",
+                "mode": "source",
+                "source": true
+              }
             }
           }
         ]
@@ -81,6 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "diary/_posts/2022-03-05-Free again.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -97,6 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "diary/_posts/2022-03-05-Free again.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -107,7 +113,9 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {}
+              "state": {
+                "file": "diary/_posts/2022-03-05-Free again.md"
+              }
             }
           },
           {
@@ -137,20 +145,28 @@
   },
   "active": "eb83e811ff332a1b",
   "lastOpenFiles": [
-    "note/_posts/2023-10-05-Install miniOS on vmware.md",
-    "_drafts/YYYY-MM-DD-Note.md",
-    "note/_posts/2020-10-15-cmd of firewalld.md",
-    "_drafts/YYYY-MM-DD-Diary.md",
-    "_drafts/Untitled-1.md",
-    "_drafts/Kris0406.md",
+    "note/_posts/2022-04-04-Yi Lei.md",
+    "diary/_posts/2022-03-05-Free again.md",
+    "note/_posts/2024-03-01-Chandler's method.md",
     "_drafts/Kris 0310.md",
-    "_drafts/Kris 0305.md",
     "_drafts/Kris.md",
+    "_drafts/Kris0406.md",
+    "_drafts/YYYY-MM-DD-Note.md",
+    "note/_posts/2022-06-23-Socially insecure.md",
+    "note/_posts/2022-06-02-Intimate.md",
+    "diary/_posts/2022-05-07-Self-deception.md",
+    "_drafts/YYYY-MM-DD-Diary.md",
+    "diary/_posts/2023-08-02-Migration to arch linux.md",
+    "diary/_posts/2022-03-23-fragments.md",
+    "diary/_posts/2022-04-21-I just don't belong here.md",
+    "README.md",
+    "note/_posts/2023-10-05-Install miniOS on vmware.md",
+    "note/_posts/2020-10-15-cmd of firewalld.md",
+    "_drafts/Untitled-1.md",
     "diary/_posts/2020-10-04-farewell tsingtao.md",
     "2024-02-28.md",
     "about.md",
     "404.md",
-    "README.md",
     "Untitled.canvas",
     "diary/_posts/2020-11-03-only you can hear.md",
     "diary/_posts/2021-01-24-trivia.md"
