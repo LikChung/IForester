@@ -23,7 +23,7 @@ author1:
   # Comment/uncommet to show/hide
   # Rearrange to change the order in which they appear
   social:
-    twitter:           lik_chung
+    # twitter:         <username>
     # github:          <username>
     email:             jerry.lik.chung@gmail.com
     rss:               https://iforester.me/feed.xml
