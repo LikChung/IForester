@@ -4,19 +4,15 @@
     "type": "split",
     "children": [
       {
-        "id": "86d0e4501a59cec2",
+        "id": "0a433f9f421c0926",
         "type": "tabs",
         "children": [
           {
-            "id": "05efc15ea1a53788",
+            "id": "587ad4b949678d09",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "diary/_posts/2022-03-05-Free again.md",
-                "mode": "source",
-                "source": true
-              }
+              "type": "empty",
+              "state": {}
             }
           }
         ]
@@ -85,7 +81,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "diary/_posts/2022-03-05-Free again.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +97,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "diary/_posts/2022-03-05-Free again.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -113,9 +107,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "diary/_posts/2022-03-05-Free again.md"
-              }
+              "state": {}
             }
           },
           {
@@ -139,12 +131,13 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "canvas:新建白板": false,
-      "templates:插入模板": false
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false
     }
   },
-  "active": "05efc15ea1a53788",
+  "active": "8c26df8c9ee9a840",
   "lastOpenFiles": [
+    "diary/_posts/2022-03-05-Free again.md",
     "未命名.canvas",
     "_drafts/Kris 0310.md",
     "_drafts/Kris.md",
@@ -179,7 +172,6 @@
     "note/_posts/2022-04-04-Yi Lei.md",
     "note/_posts/2023-03-02-Norwegian wood.md",
     "note/_posts/2023-10-05-Install miniOS on vmware.md",
-    "diary/_posts/2022-03-05-Free again.md",
     "diary/_posts/2022-05-07-Self-deception.md",
     "note/_posts/2023-03-02-My cheesecake shaped poverty.md",
     "docs/docs/README.md",
