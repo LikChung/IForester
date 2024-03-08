@@ -3,7 +3,7 @@
 # Change `author1` to your shortname.
 author1:
   name:              Jerry Chung
-  email:             jerry.lik.chung@gmail.com
+  email:             iforester.me@domainsbyproxy.com
 
   # Used at the bottom of each page and at the top of the `about` layout
   # Markdown enabled, can use multiple paragraphs (enabled by `|`)
@@ -23,7 +23,7 @@ author1:
   # Comment/uncommet to show/hide
   # Rearrange to change the order in which they appear
   social:
-    # twitter:         <username>
+    twitter:           lik_chung
     # github:          <username>
     email:             iforester.me@domainsbyproxy.com
     rss:               https://iforester.me/feed.xml
