@@ -1,6 +1,6 @@
 {
   "accentColor": "",
-  "translucency": true,
-  "cssTheme": "",
+  "translucency": false,
+  "cssTheme": "AnuPpuccin",
   "theme": "moonstone"
 }
