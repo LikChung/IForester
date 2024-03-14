@@ -4,19 +4,15 @@
     "type": "split",
     "children": [
       {
-        "id": "a1d2101ef7035161",
+        "id": "3de98371de2ecab2",
         "type": "tabs",
         "children": [
           {
-            "id": "4a9093477fa25725",
+            "id": "7673369123c211de",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "404.md",
-                "mode": "preview",
-                "source": true
-              }
+              "type": "empty",
+              "state": {}
             }
           }
         ]
@@ -69,7 +65,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 230.5
+    "width": 300
   },
   "right": {
     "id": "607a80833088c6e0",
@@ -85,7 +81,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "404.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +97,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "404.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -113,9 +107,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "404.md"
-              }
+              "state": {}
             }
           },
           {
@@ -139,14 +131,16 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "canvas:新建白板": false,
-      "templates:插入模板": false
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false
     }
   },
-  "active": "4a9093477fa25725",
+  "active": "7673369123c211de",
   "lastOpenFiles": [
-    "diary/_posts/2020-10-04-farewell tsingtao.md",
     "diary/_posts/2022-03-05-Free again.md",
+    "diary/_posts/2020-11-03-only you can hear.md",
+    "diary/_posts/2021-01-24-trivia.md",
+    "diary/_posts/2020-10-04-farewell tsingtao.md",
     "未命名.canvas",
     "_drafts/Kris 0310.md",
     "_drafts/Kris.md",
@@ -190,8 +184,6 @@
     "_site/README.md",
     "diary/_posts/2022-02-19-Plague.md",
     "diary/_posts/2022-04-21-I just don't belong here.md",
-    "note/_posts/2020-10-15-cmd of firewalld.md",
-    "note/_posts/2020-10-17-ssh login.md",
     "Untitled.canvas"
   ]
 }
