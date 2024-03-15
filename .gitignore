@@ -41,6 +41,7 @@ node_modules
 package*.json
 vendor
 .bundle
+.obsidian
 .sass-cache
 .jekyll-metadata
 .jekyll-cache
