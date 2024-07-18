@@ -10,8 +10,8 @@ source "https://rubygems.org"
 # Happy Jekylling!
 gem "jekyll", "~> 4.1"
 
-#gem "jekyll-theme-hydejack", "~> 9.0"
-gem "jekyll-theme-hydejack", path: "./#jekyll-theme-hydejack-pro"
+gem "jekyll-theme-hydejack", "~> 9.0"
+#gem "jekyll-theme-hydejack", path: "./#jekyll-theme-hydejack-pro"
 
 # IMPORTANT: The followign gem is used to compile math formulas to 
 # KaTeX during site building.
