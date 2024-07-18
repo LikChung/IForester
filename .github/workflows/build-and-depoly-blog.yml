@@ -36,8 +36,8 @@ jobs:
       run: |
         cp -rf /home/runner/work/IForester/IForester/_site/* /home/runner/work/IForester/IForester/docs
         rm -rf /home/runner/work/IForester/IForester/docs/docs
-        rm /home/runner/work/IForester/IForester/docs/README.md
-        rm /home/runner/work/IForester/IForester/docs/redirects.json
+       # rm /home/runner/work/IForester/IForester/docs/README.md
+       # rm /home/runner/work/IForester/IForester/docs/redirects.json
 
     - name: Commit and push
       run: |
