@@ -28,6 +28,7 @@ jobs:
     
     - name: Build blog
       run: |
+        bundle update
         JEKYLL_ENV=production 
         bundle exec jekyll build
     
