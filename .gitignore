@@ -39,15 +39,15 @@ validation-report.json
 # Folders to ignore
 node_modules
 package*.json
-vendor
-.bundle
+#vendor
+#.bundle
 .obsidian
 .sass-cache
-.jekyll-metadata
-.jekyll-cache
-*.gem
+#.jekyll-metadata
+#.jekyll-cache
+#*.gem
 _zip
-_site
+#_site
 /stats.json
 /dist
 /build
