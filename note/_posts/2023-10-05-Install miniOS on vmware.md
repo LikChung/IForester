@@ -7,7 +7,6 @@ description: >
 
 image: 
 sitemap: true
-
 ---
 
 To install MiniOS on VMWare, please follow the steps below to install MiniOS on VMWare.

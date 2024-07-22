@@ -6,9 +6,7 @@ description: >
   Chromatogram view显示异常的非连续性noise，一个个noise peaks，波谷伴随着ion mobility的信号中断。Column pressure比初始高出一截。要么column堵了，要么ion source污染了。
 
 image: /assets/img/broken bear.jpg
-no_groups: true
 sitemap: true
-
 ---
 
 下午三点半，仪器信号突然异常，白费两个小时做无用功，才发现主要问题是信号采集软件出bug，只需重启就能解决。于是绷了好久的情绪开始松动，尽管维持着表面的平静，内心逐渐从开始的烦躁到沮丧，再到苦闷无力。实验本来就会伴随各种意外状况，这么些年的经验何尝不知？只是在特别疲劳的状态下，还是难以掩饰处理意外时的力不从心，不由自主要对自己感到失望了。是，我想要更丰富的经验更敏捷的大脑更利落的操作，哪怕再怎么劳累，起码能保证不出错，而不是现在这个很逊的我。

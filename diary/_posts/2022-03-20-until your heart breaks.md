@@ -6,10 +6,9 @@ description: >
   "Is this what it means to have growing pains? Never come out the way you went in the same. Just as diamonds shine from pressure. You don't know true love until your heart breaks"
 
 image: /assets/img/lonely sea.jpg
-no_groups: true
 sitemap: true
-
 ---
+
 有脚步嗒嗒作响，是谁奔走在旧时光？
 
 应该是一首歌的结束，与另一首歌的开始。

@@ -7,7 +7,6 @@ description: >
 
 image: /assets/img/Norwegian wood.jpg
 sitemap: true
-
 ---
 
 １９７０年这一陌生年轮来临了，我的２０岁已算彻底告终，而踏入新的沼泽地带。学年末有考试，我比较轻松地一一过关。因为别无他事，几乎天天到校，即使不特别用功，应付考试也轻而易举。

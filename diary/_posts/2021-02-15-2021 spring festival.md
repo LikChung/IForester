@@ -6,9 +6,7 @@ description: >
     变化其实无时无刻不在发生，只是太过于稀松平常，或者太过于麻木不仁，以至于忽视了每天身心的变化，直到累积到春节，这个约定俗成的节点，才恍然发现。
 
 image: /assets/img/2021 spring festival.jpg
-no_groups: true
 sitemap: true
-
 ---
 
 香港的春节假日不比内地长，今天是正月初四，明天便是新一年工作日的开始。

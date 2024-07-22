@@ -6,9 +6,7 @@ description: >
     “I hear the wind blow. Through the tree so soft and so slow. Telling me I've got to go"
 
 image: /assets/img/ferry.jpg
-no_groups: true
 sitemap: true
-related_posts: false
 ---
 
 并不在意去逛哪座庙宇，在意的是身旁会不会有你

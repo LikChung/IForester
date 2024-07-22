@@ -6,7 +6,6 @@ description: >
   人群中的我身边没有陪同者，我拥有的仅仅一个相伴三年的背包，但不意味着我始终孤单。我曾有过美好的回忆，此刻亦拥有挂念之人，也许他们同样也在某一刻思念着我。想到如此，不禁如释重负，我低头对挪不动的双腿默默说，走吧，走吧。
 
 image: /assets/img/farewell tsingtao.jpg
-no_groups: true
 sitemap: true
 ---
 

@@ -7,7 +7,6 @@ description: >
 
 image: /assets/img/anna.jpg
 sitemap: true
-
 ---
 
 最近翻《安娜•卡列尼娜》，开始重新思考这个问题。

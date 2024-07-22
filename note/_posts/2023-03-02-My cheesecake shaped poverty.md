@@ -7,7 +7,6 @@ description: >
 
 image: /assets/img/Railway house.jpg
 sitemap: true
-
 ---
 
 我们都管那个地方叫 「三角地带」。此外我琢磨不出如何称呼是好。因为那的的确确是个三角形，画上画的一般。我和她就住在那个地方，一九七三年或七四年的事了。

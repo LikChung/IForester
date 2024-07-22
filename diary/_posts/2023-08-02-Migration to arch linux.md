@@ -6,7 +6,6 @@ description: >
     好久没有更新博客，这一次是因为博客迁移到了 Arch Linux 上，信手写个记录。也算是一种自我敦促，敦促自己不要鸽下去了。
 
 image: /assets/img/My arch linux.jpg
-no_groups: true
 sitemap: true
 ---
 

@@ -7,7 +7,6 @@ description: >
 
 image: /assets/img/dark sea.jpeg
 sitemap: true
-
 ---
 
 蜜蜂的刺，一用即喪失了它自己的生命；犬儒的刺，一用則茍延了他自己的生命。他們就是如此不同。

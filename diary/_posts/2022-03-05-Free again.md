@@ -6,7 +6,6 @@ description: >
     没有料到遭遇又一次隔离，好在只有短短七天，熬过去便释怀了。
 
 image: /assets/img/Kwun Tong.jpg
-no_groups: true
 sitemap: true
 ---
 

@@ -6,13 +6,7 @@ description: >
   離開台灣的七月，我給桃園撥了一通電話。他們告訴我，姑婆几周前走了。沒能兌現給她的任何承諾，聊天、早餐，全是空言。
 
 image: /assets/img/black swan.jpg
-no_groups: true
 sitemap: true
-
-related_posts:
-  - diary/_posts/2022-03-20-until your heart breaks.md
-  - diary/_posts/2022-02-19-Plague.md
-  - diary/_posts/2021-02-15-2021 spring festival.md
 ---
 
 #### <center>1</center>

@@ -6,10 +6,9 @@ description: >
   Keep updating till Nov. 12, the deadline of quarantine.
 
 image: /assets/img/days in quarantine.jpg
-no_groups: true
 sitemap: true
-
 ---
+
 2020 年 10 月 29 日，从家乡乘 D3333 次动车前往深圳北站，转的士过深圳湾口岸入港，我将开始新的求学和科研生涯。
 
 由于今年声势浩大的 COVID-19 疫情，外地人入港后需执行 14 天自我隔离。
