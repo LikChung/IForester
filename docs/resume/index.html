@@ -32,7 +32,7 @@
 <meta name="twitter:card" content="summary" />
 <meta property="twitter:title" content="Résumé*" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jerry Chung"},"dateModified":"2024-07-22T08:00:18+00:00","description":"This is the description of your resume page, as it will be seen by search engines. You’ll probably want to modify it in resume.md, and maybe set hide_description to true in the front matter.","headline":"Résumé*","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://iforester.me/assets/deco/logo.png"},"name":"Jerry Chung"},"url":"https://iforester.me/resume/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Jerry Chung"},"dateModified":"2024-07-22T08:37:31+00:00","description":"This is the description of your resume page, as it will be seen by search engines. You’ll probably want to modify it in resume.md, and maybe set hide_description to true in the front matter.","headline":"Résumé*","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://iforester.me/assets/deco/logo.png"},"name":"Jerry Chung"},"url":"https://iforester.me/resume/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -105,7 +105,7 @@
   w._search = {
     DATA_URL: '/assets/sitedata.json?no-cache',
     STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2024-07-22T08:00:41+00:00',
+    INDEX_KEY: 'index--2024-07-22T08:37:56+00:00',
   };
   w._clapButton = true;
 }(window);</script>
@@ -859,22 +859,6 @@ html{--accent-color: rgb(144,158,174);--accent-color-faded: rgba(144, 158, 174, 
 </small></p>
   
   
-    <nav class="legal"><small>
-    
-      
-      <a class="heading flip-title" href="/LICENSE/">LICENSE</a>
-      |
-    
-      
-      <a class="heading flip-title" href="/NOTICE/">NOTICE</a>
-      |
-    
-      
-      <a class="heading flip-title" href="/CHANGELOG/">CHANGELOG</a>
-      
-    
-    </small></nav>
-  
   
   <hr class="sr-only"/>
 </footer>
@@ -924,11 +908,11 @@ html{--accent-color: rgb(144,158,174);--accent-color-faded: rgba(144, 158, 174, 
       <li>
         <a
           id="_drawer--opened"
-          href="/blog/"
+          href="/about/"
           class="sidebar-nav-item "
           
         >
-          Blog
+          About
         </a>
       </li>
     
@@ -936,11 +920,11 @@ html{--accent-color: rgb(144,158,174);--accent-color-faded: rgba(144, 158, 174, 
       <li>
         <a
           
-          href="/projects/"
+          href="/diary/"
           class="sidebar-nav-item "
           
         >
-          Projects
+          Diary
         </a>
       </li>
     
@@ -948,11 +932,11 @@ html{--accent-color: rgb(144,158,174);--accent-color-faded: rgba(144, 158, 174, 
       <li>
         <a
           
-          href="/resume/"
+          href="/note/"
           class="sidebar-nav-item "
           
         >
-          Résumé*
+          Note
         </a>
       </li>
     
@@ -960,11 +944,11 @@ html{--accent-color: rgb(144,158,174);--accent-color-faded: rgba(144, 158, 174, 
       <li>
         <a
           
-          href="/docs/"
+          href="/archive/"
           class="sidebar-nav-item "
           
         >
-          Documentation
+          Archive
         </a>
       </li>
     
@@ -1075,7 +1059,20 @@ html{--accent-color: rgb(144,158,174);--accent-color-faded: rgba(144, 158, 174, 
     w.ga=w.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
 
     /**/
-      ga('create', 'UA-75654639-1', 'auto');
+      if (navigator.CookiesOK) {
+        ga('create', 'UA-75654639-1', 'auto');
+      } else if (d.cookie.indexOf("hy--cookies-ok=true") > -1) {
+        ga('create', 'UA-75654639-1', {
+          'storage': 'none',
+          'clientId': localStorage ? localStorage.getItem('ga--client-id') : undefined
+        });
+      } else {
+        ga('create', 'UA-75654639-1', {
+          'storage': 'none'
+        });
+        ga('set', 'forceSSL', true);
+        ga('set', 'anonymizeIp', true);
+      }
     /**/
 
     var pushStateEl = d.getElementById('_pushState');
@@ -1218,6 +1215,21 @@ Code for integrating CloudFlare's email protection with Hydejack's single page a
     <span class="sr-only">Permalink</span>
     <span class="content-hash"></span>
   </a>
+</template>
+
+  
+    <template id="_cookies-banner-template">
+  <div id="_cookies-banner" class="navbar fixed-bottom CookiesOK">
+    <div class="content">
+      <div class="nav-btn-bar">
+        <small class="faded">
+          <span>This site uses cookies. <a href="/cookies-policy/">Cookies Policy</a>.
+</span>
+          <button id="_cookies-ok" class="btn btn-primary btn-sm">Okay</button>
+        </small>
+      </div>
+    </div>
+  </div>
 </template>
 
   
