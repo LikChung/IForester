@@ -35,7 +35,7 @@
 <meta property="twitter:image" content="https://iforester.me/assets/img/unmaintainable.jpg" />
 <meta property="twitter:title" content="如何编写无法维护的代码" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Jerry Chung"},"dateModified":"2024-07-22T08:37:31+00:00","datePublished":"2022-05-25T00:00:00+00:00","description":"如何编写无法维护的代码，让自己稳拿铁饭碗 ;-) ，深入浅出讲解了一套实用生存技能，涵盖技术层面和职场小tips。原博文发布于：Roedy Green’s Mindproducts，老码农翻译，略有删节。","headline":"如何编写无法维护的代码","image":"https://iforester.me/assets/img/unmaintainable.jpg","mainEntityOfPage":{"@type":"WebPage","@id":"https://iforester.me/note/2022-05-25-Unmaintainable/"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://iforester.me/assets/deco/logo.png"},"name":"Jerry Chung"},"url":"https://iforester.me/note/2022-05-25-Unmaintainable/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Jerry Chung"},"dateModified":"2024-07-22T09:11:03+00:00","datePublished":"2022-05-25T00:00:00+00:00","description":"如何编写无法维护的代码，让自己稳拿铁饭碗 ;-) ，深入浅出讲解了一套实用生存技能，涵盖技术层面和职场小tips。原博文发布于：Roedy Green’s Mindproducts，老码农翻译，略有删节。","headline":"如何编写无法维护的代码","image":"https://iforester.me/assets/img/unmaintainable.jpg","mainEntityOfPage":{"@type":"WebPage","@id":"https://iforester.me/note/2022-05-25-Unmaintainable/"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://iforester.me/assets/deco/logo.png"},"name":"Jerry Chung"},"url":"https://iforester.me/note/2022-05-25-Unmaintainable/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -101,14 +101,14 @@
   w._publicPath = '/assets/js/';
   w._noPushState = false;
   w._noDrawer = false;
-  w._noNavbar = false;
+  w._noNavbar = true;
   w._noToc = false;
   w._noSearch = false;
   w._advertise = false;
   w._search = {
     DATA_URL: '/assets/sitedata.json?no-cache',
     STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2024-07-22T08:37:56+00:00',
+    INDEX_KEY: 'index--2024-07-22T09:11:26+00:00',
   };
   w._clapButton = true;
 }(window);</script>
@@ -126,12 +126,6 @@
 <link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans:400,400i,700,700i&display=swap" id="_fontsPreload">
 
-
-
-  <style id="_pageStyle">
-
-html{--accent-color: rgb(144,158,174);--accent-color-faded: rgba(144, 158, 174, 0.5);--accent-color-highlight: rgba(144, 158, 174, 0.1);--accent-color-darkened: #7a8b9e;--theme-color: rgb(44,54,68);--dark-mode-body-bg: hsl(215, 2.6785714286%, 17.5%);--dark-mode-border-color: hsl(215, 2.6785714286%, 22.5%)}
-</style>
 
 
 <!--<![endif]-->
@@ -1127,7 +1121,7 @@ _z // local_var OK
     
 
 
-  <aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Random Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/note/2022-03-29-Chengpeng-Li/" class="flip-title"><span>有些事要写进历史的，有些人，已不像人</span></a>  <time class="faded fine" datetime="2022-03-29T00:00:00+00:00">29 Mar 2022</time></li>          <li class="h4">  <a href="/note/2021-02-04-Reset-MacOS/" class="flip-title"><span>Mac 重置 SMC、NVRAM、PRAM 方法</span></a>  <time class="faded fine" datetime="2021-02-04T00:00:00+00:00">04 Feb 2021</time></li>          <li class="h4">  <a href="/note/2022-04-04-Yi-Lei/" class="flip-title"><span>黑暗时代的人们</span></a>  <time class="faded fine" datetime="2022-04-04T00:00:00+00:00">04 Apr 2022</time></li>      </ul></aside>
+  <aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Random Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/diary/2022-03-23-fragments/" class="flip-title"><span>碎片</span></a>  <time class="faded fine" datetime="2022-03-23T00:00:00+00:00">23 Mar 2022</time></li>          <li class="h4">  <a href="/diary/2022-03-20-until-your-heart-breaks/" class="flip-title"><span>Until your heart breaks</span></a>  <time class="faded fine" datetime="2022-03-20T00:00:00+00:00">20 Mar 2022</time></li>          <li class="h4">  <a href="/diary/2021-02-15-2021-spring-festival/" class="flip-title"><span>住在春天</span></a>  <time class="faded fine" datetime="2021-02-15T00:00:00+00:00">15 Feb 2021</time></li>      </ul></aside>
 
   
 
@@ -1345,20 +1339,7 @@ _z // local_var OK
     w.ga=w.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
 
     /**/
-      if (navigator.CookiesOK) {
-        ga('create', 'UA-75654639-1', 'auto');
-      } else if (d.cookie.indexOf("hy--cookies-ok=true") > -1) {
-        ga('create', 'UA-75654639-1', {
-          'storage': 'none',
-          'clientId': localStorage ? localStorage.getItem('ga--client-id') : undefined
-        });
-      } else {
-        ga('create', 'UA-75654639-1', {
-          'storage': 'none'
-        });
-        ga('set', 'forceSSL', true);
-        ga('set', 'anonymizeIp', true);
-      }
+      ga('create', 'UA-75654639-1', 'auto');
     /**/
 
     var pushStateEl = d.getElementById('_pushState');
@@ -1501,21 +1482,6 @@ Code for integrating CloudFlare's email protection with Hydejack's single page a
     <span class="sr-only">Permalink</span>
     <span class="content-hash"></span>
   </a>
-</template>
-
-  
-    <template id="_cookies-banner-template">
-  <div id="_cookies-banner" class="navbar fixed-bottom CookiesOK">
-    <div class="content">
-      <div class="nav-btn-bar">
-        <small class="faded">
-          <span>This site uses cookies. <a href="/cookies-policy/">Cookies Policy</a>.
-</span>
-          <button id="_cookies-ok" class="btn btn-primary btn-sm">Okay</button>
-        </small>
-      </div>
-    </div>
-  </div>
 </template>
 
   

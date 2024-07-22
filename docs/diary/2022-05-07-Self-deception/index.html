@@ -35,7 +35,7 @@
 <meta property="twitter:image" content="https://iforester.me/assets/img/broken%20bear.jpg" />
 <meta property="twitter:title" content="失败的玩具" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Jerry Chung"},"dateModified":"2024-07-22T08:37:31+00:00","datePublished":"2022-05-07T00:00:00+00:00","description":"Chromatogram view显示异常的非连续性noise，一个个noise peaks，波谷伴随着ion mobility的信号中断。Column pressure比初始高出一截。要么column堵了，要么ion source污染了。","headline":"失败的玩具","image":"https://iforester.me/assets/img/broken%20bear.jpg","mainEntityOfPage":{"@type":"WebPage","@id":"https://iforester.me/diary/2022-05-07-Self-deception/"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://iforester.me/assets/deco/logo.png"},"name":"Jerry Chung"},"url":"https://iforester.me/diary/2022-05-07-Self-deception/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Jerry Chung"},"dateModified":"2024-07-22T09:11:03+00:00","datePublished":"2022-05-07T00:00:00+00:00","description":"Chromatogram view显示异常的非连续性noise，一个个noise peaks，波谷伴随着ion mobility的信号中断。Column pressure比初始高出一截。要么column堵了，要么ion source污染了。","headline":"失败的玩具","image":"https://iforester.me/assets/img/broken%20bear.jpg","mainEntityOfPage":{"@type":"WebPage","@id":"https://iforester.me/diary/2022-05-07-Self-deception/"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://iforester.me/assets/deco/logo.png"},"name":"Jerry Chung"},"url":"https://iforester.me/diary/2022-05-07-Self-deception/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -101,14 +101,14 @@
   w._publicPath = '/assets/js/';
   w._noPushState = false;
   w._noDrawer = false;
-  w._noNavbar = false;
+  w._noNavbar = true;
   w._noToc = false;
   w._noSearch = false;
   w._advertise = false;
   w._search = {
     DATA_URL: '/assets/sitedata.json?no-cache',
     STORAGE_KEY: 'mini-search/',
-    INDEX_KEY: 'index--2024-07-22T08:37:56+00:00',
+    INDEX_KEY: 'index--2024-07-22T09:11:26+00:00',
   };
   w._clapButton = true;
 }(window);</script>
@@ -126,12 +126,6 @@
 <link rel="stylesheet" href="/assets/icomoon/style.css" id="_iconsPreload">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:700%7CNoto+Sans:400,400i,700,700i&display=swap" id="_fontsPreload">
 
-
-
-  <style id="_pageStyle">
-
-html{--accent-color: rgb(144,158,174);--accent-color-faded: rgba(144, 158, 174, 0.5);--accent-color-highlight: rgba(144, 158, 174, 0.1);--accent-color-darkened: #7a8b9e;--theme-color: rgb(44,54,68);--dark-mode-body-bg: hsl(215, 2.6785714286%, 17.5%);--dark-mode-border-color: hsl(215, 2.6785714286%, 22.5%)}
-</style>
 
 
 <!--<![endif]-->
@@ -437,7 +431,7 @@ html{--accent-color: rgb(144,158,174);--accent-color-faded: rgba(144, 158, 174, 
     
 
 
-  <aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Random Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/diary/2021-02-15-2021-spring-festival/" class="flip-title"><span>住在春天</span></a>  <time class="faded fine" datetime="2021-02-15T00:00:00+00:00">15 Feb 2021</time></li>          <li class="h4">  <a href="/diary/2022-03-20-until-your-heart-breaks/" class="flip-title"><span>Until your heart breaks</span></a>  <time class="faded fine" datetime="2022-03-20T00:00:00+00:00">20 Mar 2022</time></li>          <li class="h4">  <a href="/note/2023-03-02-Norwegian-wood/" class="flip-title"><span>挪威的森林 第十章节选</span></a>  <time class="faded fine" datetime="2023-03-02T00:00:00+00:00">02 Mar 2023</time></li>      </ul></aside>
+  <aside class="related mb4" role="complementary">  <h2 class="hr-bottom">Random Posts</h2>  <ul class="related-posts">          <li class="h4">  <a href="/note/2022-05-25-Unmaintainable/" class="flip-title"><span>如何编写无法维护的代码</span></a>  <time class="faded fine" datetime="2022-05-25T00:00:00+00:00">25 May 2022</time></li>          <li class="h4">  <a href="/diary/2022-04-21-I-just-don't-belong-here/" class="flip-title"><span>I just don't belong here</span></a>  <time class="faded fine" datetime="2022-04-21T00:00:00+00:00">21 Apr 2022</time></li>          <li class="h4">  <a href="/diary/2020-11-03-only-you-can-hear/" class="flip-title"><span>Only you can hear</span></a>  <time class="faded fine" datetime="2020-11-03T00:00:00+00:00">03 Nov 2020</time></li>      </ul></aside>
 
   
 
@@ -655,20 +649,7 @@ html{--accent-color: rgb(144,158,174);--accent-color-faded: rgba(144, 158, 174, 
     w.ga=w.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
 
     /**/
-      if (navigator.CookiesOK) {
-        ga('create', 'UA-75654639-1', 'auto');
-      } else if (d.cookie.indexOf("hy--cookies-ok=true") > -1) {
-        ga('create', 'UA-75654639-1', {
-          'storage': 'none',
-          'clientId': localStorage ? localStorage.getItem('ga--client-id') : undefined
-        });
-      } else {
-        ga('create', 'UA-75654639-1', {
-          'storage': 'none'
-        });
-        ga('set', 'forceSSL', true);
-        ga('set', 'anonymizeIp', true);
-      }
+      ga('create', 'UA-75654639-1', 'auto');
     /**/
 
     var pushStateEl = d.getElementById('_pushState');
@@ -811,21 +792,6 @@ Code for integrating CloudFlare's email protection with Hydejack's single page a
     <span class="sr-only">Permalink</span>
     <span class="content-hash"></span>
   </a>
-</template>
-
-  
-    <template id="_cookies-banner-template">
-  <div id="_cookies-banner" class="navbar fixed-bottom CookiesOK">
-    <div class="content">
-      <div class="nav-btn-bar">
-        <small class="faded">
-          <span>This site uses cookies. <a href="/cookies-policy/">Cookies Policy</a>.
-</span>
-          <button id="_cookies-ok" class="btn btn-primary btn-sm">Okay</button>
-        </small>
-      </div>
-    </div>
-  </div>
 </template>
 
   
