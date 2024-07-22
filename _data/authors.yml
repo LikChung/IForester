@@ -14,9 +14,9 @@ author1:
   picture:
     path:            /assets/deco/logo.png
     # srcset is optional, but can be used to provide higher res versions for retina displays
-    srcset:
-       1x:           /assets/icons/icon-192x192
-       2x:           /assets/icons/icon-384x384
+    #srcset:
+    #   1x:           /assets/icons/icon-192x192
+    #   2x:           /assets/icons/icon-384x384
 
   # Social media icons in sidebar
   # Comment/uncommet to show/hide

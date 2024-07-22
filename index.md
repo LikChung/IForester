@@ -1,8 +1,8 @@
 ---
 layout: blog
-title:
+title: Home
 # description: >
-#   The personal blog site by Jerry Chung.
+#   A personal blog by Jerry Chung.
 #   Established on: 2020-10-1
 no_link_title: false 
 no_excerpt: false 
