@@ -49,14 +49,14 @@ author:
 
 # Add links to the sidebar.
 menu:
-  - title:             About
-    url:               /about/
   - title:             Diary
     url:               /diary/
   - title:             Note
     url:               /note/
   - title:             Archive
     url:               /archive/
+  - title:             About
+    url:               /about/
 
 # Add links to the footer.
 # Typically you'll want to link to your cookie- or privacy policy (if appliable), etc..
@@ -193,7 +193,7 @@ google_analytics:        UA-75654639-1
 hydejack:
   # Configure the order of complementary content on blog posts
   #post_addons:         [about, newsletter, related, random, comments]
-  post_addons:         [about] # only keep about, remove related, random, etc
+  post_addons:         [] # show noting below the posts
 
   # Configure the order of complementary content on project pages
   project_addons:      [about, newsletter, other, comments]
