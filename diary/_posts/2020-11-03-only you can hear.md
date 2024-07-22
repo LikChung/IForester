@@ -6,6 +6,7 @@ description: >
   When I was a kid, I loved a song by Jay Chou termed Only you can hear. I remember the bland and uninspired story in the MV about a couple of young lovers. The story about the meeting, falling in love, disagreements, arguments, and separations has little to do with my life of the time. While that was the story I understood as a child - the importance of communication in intimate relationships. So much so that I wanna steal the song title.
 
 image: /assets/img/the last conversation.jpg
+no_groups: true
 sitemap: true
 
 ---

@@ -6,6 +6,7 @@ description: >
   Chromatogram view显示异常的非连续性noise，一个个noise peaks，波谷伴随着ion mobility的信号中断。Column pressure比初始高出一截。要么column堵了，要么ion source污染了。
 
 image: /assets/img/broken bear.jpg
+no_groups: true
 sitemap: true
 
 ---

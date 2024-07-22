@@ -6,8 +6,8 @@ description: >
     好久没有更新博客，这一次是因为博客迁移到了 Arch Linux 上，信手写个记录。也算是一种自我敦促，敦促自己不要鸽下去了。
 
 image: /assets/img/My arch linux.jpg
+no_groups: true
 sitemap: true
-
 ---
 
 IForester 是一个静态的博客，它最初的搭建和之后的每一次编译都是在一台运行 Manjaro 的 vm 虚拟机上完成的。为什么不在 host 上建站而非要费力在 vm 上实现呢？因为我只想在 host 配置整洁的开发环境来完成工作需求，而不太愿意安装 jekyll 依赖的那堆东西。如此，vm 作为一个代班，唯一的任务就是编译 jekyll，然后将编译好的静态文件部署到服务器上，不用担心万恶的依赖和胡搅蛮缠的环境配置，我觉得蛮 k.i.s.s. 的。

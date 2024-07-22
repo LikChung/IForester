@@ -6,6 +6,7 @@ description: >
   Keep updating till Nov. 12, the deadline of quarantine.
 
 image: /assets/img/days in quarantine.jpg
+no_groups: true
 sitemap: true
 
 ---
