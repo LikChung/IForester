@@ -29,24 +29,6 @@
       "url": "/"
     },{
       
-      "title": "Posts",
-      "description": "This is the list layout for showing blog posts, which shows just the title and groups them by year of publication. Check out the blog layout for comparison.\n",
-      "content": "\n",
-      "url": "/posts/"
-    },{
-      
-      "title": "Projects",
-      "description": "How people are using Hydejack in the real world.  This page is built using the projects layout* that you can use yourself to build a portfolio.\n",
-      "content": "\n",
-      "url": "/projects/"
-    },{
-      
-      "title": "Résumé*",
-      "description": "This is the description of your resume page, as it will be seen by search engines. You’ll probably want to modify it in resume.md, and maybe set hide_description to true in the front matter.\n",
-      "content": "\n",
-      "url": "/resume/"
-    },{
-      
       
       
       "content": "\n",
@@ -382,7 +364,7 @@
     },{
       
       "title": "Diary",
-      "date": "2024-07-22 16:12:16 +0000",
+      "date": "2024-07-23 03:36:59 +0000",
       
       "content": "\n",
       "categories": [],

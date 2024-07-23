@@ -29,7 +29,7 @@ const SHELL_CACHE = "shell-9.1.6--v13--sw/";
 const ASSETS_CACHE = "assets--v13--sw/";
 
 // The cache for regular content, which will be invalidated every time you make a new build.
-const CONTENT_CACHE = "content--2024-07-22T16:12:16+00:00--sw/";
+const CONTENT_CACHE = "content--2024-07-23T03:36:59+00:00--sw/";
 
 // A URL search parameter you can add to external assets to cache them in the service worker.
 const SW_CACHE_SEARCH_PARAM = "sw-cache";
@@ -57,15 +57,6 @@ const STATIC_FILES = [
   /**/"/assets/deco/logo.png",
   /**/"/assets/deco/my_blog.jpg",
   /**/"/assets/deco/sidebar-bg.jpg",
-  /**/"/assets/icons/favicon.ico",
-  /**/"/assets/icons/icon-128x128.png",
-  /**/"/assets/icons/icon-144x144.png",
-  /**/"/assets/icons/icon-152x152.png",
-  /**/"/assets/icons/icon-192x192.png",
-  /**/"/assets/icons/icon-384x384.png",
-  /**/"/assets/icons/icon-512x512.png",
-  /**/"/assets/icons/icon-72x72.png",
-  /**/"/assets/icons/icon-96x96.png",
   /**/"/assets/img/2021%20spring%20festival.jpg",
   /**/"/assets/img/Kwun%20Tong.jpg",
   /**/"/assets/img/My%20arch%20linux.jpg",
@@ -619,6 +610,15 @@ const STATIC_FILES = [
   /**/"/assets/icomoon/fonts/icomoon.woff",
   /**/"/assets/icomoon/selection.json",
   /**/"/assets/icomoon/style.css",
+  /**/"/assets/icons/favicon.ico",
+  /**/"/assets/icons/icon-128x128.png",
+  /**/"/assets/icons/icon-144x144.png",
+  /**/"/assets/icons/icon-152x152.png",
+  /**/"/assets/icons/icon-192x192.png",
+  /**/"/assets/icons/icon-384x384.png",
+  /**/"/assets/icons/icon-512x512.png",
+  /**/"/assets/icons/icon-72x72.png",
+  /**/"/assets/icons/icon-96x96.png",
   /**/"/assets/img/logo.png",
   /**/"/assets/img/sidebar-bg.jpg",
   /**/"/assets/img/swipe.svg",
