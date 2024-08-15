@@ -3,6 +3,8 @@ layout: post
 title: 关于未来的无题
 categories: [note]
 description: > 
+    作者：李承鹏
+    
     谁知道岁月流转，未来会发生什么呢。有没有一个痴情而饥饿的小段躺在锅里，有没有一个大呼小叫的大老李骂着“放下，不准吃，这他娘的……”。
 
 #image: /assets/img/blog/
