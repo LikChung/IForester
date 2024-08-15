@@ -29,7 +29,7 @@ const SHELL_CACHE = "shell-9.1.6--v13--sw/";
 const ASSETS_CACHE = "assets--v13--sw/";
 
 // The cache for regular content, which will be invalidated every time you make a new build.
-const CONTENT_CACHE = "content--2024-08-15T03:12:36+00:00--sw/";
+const CONTENT_CACHE = "content--2024-08-15T03:15:30+00:00--sw/";
 
 // A URL search parameter you can add to external assets to cache them in the service worker.
 const SW_CACHE_SEARCH_PARAM = "sw-cache";
@@ -412,6 +412,7 @@ const STATIC_FILES = [
   /**/"/docs/note/2023-03-02-Norwegian-wood/index.html",
   /**/"/docs/note/2023-10-05-Install-miniOS-on-vmware/index.html",
   /**/"/docs/note/2024-03-01-Chandler's-method/index.html",
+  /**/"/docs/note/2024-08-15-Untitled-for-the-future/index.html",
   /**/"/docs/note/index.html",
   /**/"/docs/package-lock.json",
   /**/"/docs/package.json",
