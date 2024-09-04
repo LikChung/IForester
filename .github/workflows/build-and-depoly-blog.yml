@@ -23,8 +23,8 @@ jobs:
         bundler-cache: true # Runs 'bundle install' and caches installed gems automatically.
 
     # Update dependencies
-    #- name: Update dependencies
-    #  run: bundle update
+    - name: Update dependencies
+      run: bundle update
     
     - name: Build blog
       run: |
