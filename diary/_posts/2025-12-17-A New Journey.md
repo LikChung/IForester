@@ -1,11 +1,11 @@
 ---
 layout: post
-title: TITLE
+title: A New Journey
 categories:
   - diary
 description: |
   DESCRIPTION
-image: /assets/img/blog/
+image: /assets/img/blog/new journey.jpg
 sitemap: true
 ---
 今天是入職的第三天，且容我流水賬式大緻説説近幾個月的狀況。
@@ -22,7 +22,7 @@ sitemap: true
 
 大學如何呢？確如教授所言，有內地化傾向。從層層門禁，和部門職員行政缺乏靈活，可一窺一二。最有感觸者，乃辦公室所處樓層廁所皆「員工專用」，非持有鑰匙不可入內，實為不便。
 
-一切尚未完全步入正軌，留待後續更新。
+一切尚未完全步入正軌，此刻獨坐在辦公室，夕陽即將落下，十二月的香港溫暖如春。留待我後續更新。
 
 
 
