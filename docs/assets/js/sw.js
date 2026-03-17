@@ -29,7 +29,7 @@ const SHELL_CACHE = "shell-9.1.6--v13--sw/";
 const ASSETS_CACHE = "assets--v13--sw/";
 
 // The cache for regular content, which will be invalidated every time you make a new build.
-const CONTENT_CACHE = "content--2026-03-17T03:17:58+00:00--sw/";
+const CONTENT_CACHE = "content--2026-03-17T03:47:56+00:00--sw/";
 
 // A URL search parameter you can add to external assets to cache them in the service worker.
 const SW_CACHE_SEARCH_PARAM = "sw-cache";
@@ -79,6 +79,7 @@ const STATIC_FILES = [
   /**/"/assets/img/dark%20sea.jpeg",
   /**/"/assets/img/days%20in%20quarantine.jpg",
   /**/"/assets/img/desktop.jpg",
+  /**/"/assets/img/dreams.jpg",
   /**/"/assets/img/farewell%20tsingtao.jpg",
   /**/"/assets/img/ferry.jpg",
   /**/"/assets/img/intimate.jpg",
@@ -444,6 +445,7 @@ const STATIC_FILES = [
   /**/"/docs/diary/2024-12-26-The-Graduate-is-just-a-suck-movie/index.html",
   /**/"/docs/diary/2025-12-17-A-New-Journey/index.html",
   /**/"/docs/diary/2025-12-17-New-Journey/index.html",
+  /**/"/docs/diary/2026-03-17-Dreams/index.html",
   /**/"/docs/diary/index.html",
   /**/"/docs/feed.xml",
   /**/"/docs/index.html",
