@@ -1,10 +1,10 @@
 ---
 layout: post
-title: 碎片
-categories: [diary]
-description: > 
+title: 如烟
+categories:
+  - diary
+description: |
   離開台灣的七月，我給桃園撥了一通電話。他們告訴我，姑婆几周前走了。沒能兌現給她的任何承諾，聊天、早餐，全是空言。
-
 image: /assets/img/black swan.jpg
 sitemap: true
 ---
