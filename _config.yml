@@ -72,19 +72,22 @@ menu:
 copyright:             © 2025. All rights reserved.
 
 # Format of the permalinks
-#permalink:             /blog/:categories/:year-:month-:day-:title/
 permalink:             /:categories/:year-:month-:day-:title/
 
 # Pagination configuration (used by the `blog` layout)
 paginate:              10
-#paginate_path:         /blog/:num/
 paginate_path:         /:num/
 
 
 # Theme
 # ---------------------------------------------------------------------------------------
 
+# This will use the gem `jekyll-theme-hydejack`, as defined in the sibling `Gemfile`.
 theme: jekyll-theme-hydejack
+
+# You can uncomment `theme` above and replace it with `remote_theme` here iff you are using the 
+# `jekyll-remote-theme` plugin (which is the case when using the legacy GitHub Pages pipeline).
+# This will fetch the `v9` branch of the public Hydejack repository on GitHub.
 # remote_theme: hydecorp/hydejack@v9
 
 
@@ -112,7 +115,8 @@ font:                  Noto Sans, Helvetica, Arial, sans-serif
 # To change font-weight, see _sass/variables.scss
 font_heading:          Roboto Slab, Helvetica, Arial, sans-serif
 
-# The font used for code blocks. Expects a string that is a valid CSS font-family value.
+# The font used for code blocks. Expects a string that is a valid CSS font-family value. 
+# Defaults to the [System Monospace Font Stack](https://qwtel.com/posts/software/the-monospaced-system-ui-css-font-stack/).
 font_code:             Fira Code, Menlo, Monaco, Consolas, monospace;
 
 defaults:
@@ -128,10 +132,10 @@ defaults:
   #      overlay:       false
 
   # Don't include documents in assets in the sitemap
-  #- scope:
-  #    path:            assets/
-  #  values:
-  #    sitemap:         false
+  - scope:
+      path:            assets/
+    values:
+      sitemap:         false
 
   # Don't include licenses in sitemap (feel free to delete)
   #- scope:
@@ -192,8 +196,7 @@ google_analytics:        UA-75654639-1
 
 hydejack:
   # Configure the order of complementary content on blog posts
-  #post_addons:         [about, newsletter, related, random, comments]
-  post_addons:         [] # show noting below the posts
+  post_addons:         [about, newsletter, related, random, comments]
 
   # Configure the order of complementary content on project pages
   project_addons:      [about, newsletter, other, comments]
@@ -223,7 +226,7 @@ hydejack:
 
   # Set to `true` if you don't intend on changing the accent color on a per-page basis. 
   # This will increase site build speed!
-  no_page_style:       true
+  no_page_style:       false
 
   # Code blocks and tables "break" the layout by spanning the full available width.
   # Set this to true if you want them to be the same width as other content.
@@ -238,7 +241,7 @@ hydejack:
   no_third_column:     false
 
   # Set to `true` if you don't like oversized headlines on large screens.
-  no_large_headings:   true
+  no_large_headings:   false
 
   # Set to `true` if you do not want to expose your resume and projects
   # in machine-readable formats.
@@ -251,7 +254,8 @@ hydejack:
   # Disable the breadcrumbs above the title
   no_breadcrumbs:      false
 
-  # Set to `true` when building with the `--lsi` option
+  # Set to `true` when building with the `--lsi` option.
+  # The net effect is to use the Jekyll-provided `site.related_posts` variable.
   use_lsi:             true
 
   # When using Google Analytics, set to `true` to display a cookie notice banner.
@@ -267,8 +271,8 @@ hydejack:
   # seeing an old date. 
   hide_dates:          false
 
-  # TODO
-  hide_last_modified:  true
+  # Similarly, showing last modified date can devalue a post if it is too far in the past.
+  hide_last_modified:  false
 
   # Note that dark mode only works in the PRO version of Hydejack.
   dark_mode:
@@ -297,17 +301,16 @@ hydejack:
 
 collections:
   featured_categories:
-  #  permalink:         /blog/:name/
     permalink:         /:name/
     output:            true
 
-  #featured_tags:
-  #  permalink:         /tag-:name/
-  #  output:            true
+  featured_tags:
+    permalink:         /tag-:name/
+    output:            true
 
-  #projects:
-  #  permalink:         /projects/:path/
-  #  output:            true
+  projects:
+    permalink:         /projects/:path/
+    output:            true
 
 
 # File inclusion/exclusion
@@ -315,16 +318,21 @@ collections:
 
 exclude:
   - ./#jekyll-theme-hydejack/node_modules
+  - ./#jekyll-theme-hydejack/assets
   - ./#jekyll-theme-hydejack/.git
   - .jekyll-cache
   - .sass-cache
+  - .ruby-lsp
+  - .wrangler
   - '*.toml'
   - vendor
   - Gemfile
   - Gemfile.lock
-  - LICENSE.md
+  - functions
 include:
+  - _routes.json
   - .well-known
+  - LICENSE.md
 
 
 # Plugins
