@@ -19,6 +19,9 @@ url:                   https://iforester.me
 # You may also provide a location, e.g.: en-us, de_AT.
 lang:                  en
 
+# Timezone for date parsing/display. Affects post dates written without a time.
+timezone:              Asia/Hong_Kong
+
 # The title of your blog. Used in the sidebar and the browser tab.
 title:                 IForester
 
@@ -329,6 +332,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - functions
+  - publish.ps1
 include:
   - _routes.json
   - .well-known
