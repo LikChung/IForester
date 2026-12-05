@@ -332,7 +332,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - functions
-  - publish.ps1
+  - publish.sh
 include:
   - _routes.json
   - .well-known

@@ -15,7 +15,7 @@ sitemap: true
 # published: false            # 写不完就先关掉，Jekyll 直接跳过构建
 ---
 
-<!-- 发布前删掉本注释（publish.ps1 会代查大部分事项）
+<!-- 发布前删掉本注释（publish.sh 会代查大部分事项）
 · 文件名：日期 + 英文短 slug，如 2026-05-01-A quiet morning.md；日期即文章日期
 · 封面：image: /assets/img/xxx.jpg；留空则列表页不出图
 · 插图：Obsidian 粘贴后把 ![](assets/img/x.png) 改成 ![](/assets/img/x.png)，斜杠不能少
