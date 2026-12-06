@@ -26,6 +26,7 @@ nbproject
 *.sublime-project
 *.sublime-workspace
 .idea
+# 只忽略 Obsidian 的个人窗口状态；app.json / templates.json 纳入版本控制以跨机器同步设置
 .obsidian/workspace.json
 
 # Komodo
@@ -41,7 +42,9 @@ node_modules
 package*.json
 vendor
 .bundle
-.obsidian
+.obsidian/*
+!.obsidian/app.json
+!.obsidian/templates.json
 .sass-cache
 .jekyll-metadata
 .jekyll-cache

@@ -12,17 +12,13 @@ Please give precious credits to the theme author [qwtel](https://github.com/qwte
 
 ## 写作流程
 
-1. **起草**：在 Obsidian 里新建 `_drafts/YYYY-MM-DD-English slug.md`，用核心 Templates 插件插入 `YYYY-MM-DD-Diary` 或 `YYYY-MM-DD-Note` 模板，填好 `title`、`description`、`image` 后写正文。
-2. **发布**：在仓库根目录运行（Windows 用 Git Bash，macOS/Linux 直接用终端）
+发布 = 一个开关 + 一个按钮，不需要命令行。
 
-   ```bash
-   ./publish.sh 'YYYY-MM-DD-English slug'        # 分类自动从 front matter 推断
-   ```
+1. **写**：在 Obsidian 里打开 `diary/_posts/`（或 `note/_posts/`）中任一篇文章，Ctrl+N 新建笔记（新笔记自动落在同目录），命名为 `YYYY-MM-DD-English slug.md`，插入模板（命令面板 → Templates: Insert template）。front matter 自带 `published: false`——此时它只是草稿，完全不构建、不进列表/RSS/sitemap/搜索。
+2. **发**：把 `published: false` 改成 `true`，点 VS Code 左侧源代码管理的 **Sync Changes** 按钮。完事。
+3. **校验**：push 后 GitHub Actions 先跑 `validate-posts.sh`（占位 title、Obsidian 双链、图片缺前导斜杠、图片文件不存在、非 ASCII slug 等），有错会在 push/PR 上标红，线上保持上一版。想 push 前自查可本地跑 `bash .github/validate-posts.sh`。
 
-   脚本会：校验 front matter / 图片路径 / Obsidian 双链 → 把 `](assets/…` 改成 `](/assets/…` → 移动到 `<category>/_posts/` → commit 并 push。可用 `--dry-run` 预演、`--no-push` 只提交、`--keep` 保留草稿。
-3. **验证**：push 到 `main` 自动部署；开 PR 则只做构建校验不部署，front matter 出错会在 PR 上标红。
-
-规范：文件名用英文短 slug（URL 直接取自文件名）；图片放 `assets/img/`，正文引用必须带前导斜杠 `/assets/img/…`；文件名写未来日期即为定时发布（`future` 默认 false，需到点后重新触发一次部署，GitHub 会在仓库 60 天无活动后停用定时任务，届时手动 workflow_dispatch 即可）。
+约定：文件名即 URL，用英文短 slug；图片放 `assets/img/`，正文引用必须带前导斜杠 `/assets/img/…`；文件名写未来日期即为定时发布（到点需触发一次部署，如手动 workflow_dispatch）。模板里的提示全是 YAML 注释，永远不会出现在页面上，不用删。
 
 ## Deployment notes
 

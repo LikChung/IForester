@@ -34,6 +34,10 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0  # Fetch whole history for jekyll-last-modified-at plugin
+      - name: Validate posts
+        # Fail fast before installing Ruby: placeholder front matter, [[wikilinks]],
+        # missing images, or ](/assets typos abort the build here instead of deploying broken pages.
+        run: bash .github/validate-posts.sh
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
